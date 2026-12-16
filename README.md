@@ -9,4 +9,5 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/yavuzcan441/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (0)
+## Siteler (1)
+- Watched DeaTHLesS Iptv — https://file.garden
