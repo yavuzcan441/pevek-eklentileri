@@ -4,9 +4,9 @@
   "name": "Hera34",
   "mainUrl": "http://hera34.xyz:8080",
   "lang": "tr",
-  "types": ["Live"],
+  "types": ["Live", "Movie", "TvSeries", "Anime", "Documentary", "Music"],
   "iconUrl": "",
-  "version": 1,
+  "version": 6,
   "headers": {},
   "search": {
     "url": "http://hera34.xyz:8080/get.php?username=O5BsH27n&password=L0ASMAPm&type=m3u_plus",
