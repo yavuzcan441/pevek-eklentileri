@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "id": "pvka38ec9-hera34-b3b540ba",
+    "type": "tv",
+    "name": "TR: NTV FHD",
+    "posterShape": "square",
+    "genres": [
+      "Tüm Kanallar"
+    ],
+    "poster": "http://sltv-icon.cms-s.com/logo/turkeyT/ntv_haber.png",
+    "logo": "http://sltv-icon.cms-s.com/logo/turkeyT/ntv_haber.png"
+  }
+}

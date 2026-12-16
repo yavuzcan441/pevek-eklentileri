@@ -17,6 +17,11 @@
   "catalogs": [
     {
       "type": "tv",
+      "id": "pvka38ec9-hera34-0",
+      "name": "Hera34 · Tüm Kanallar"
+    },
+    {
+      "type": "tv",
       "id": "pvka38ec9-watcheddeathlessiptv-0",
       "name": "Watched DeaTHLesS Iptv · Tüm Kanallar"
     },

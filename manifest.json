@@ -30,10 +30,9 @@
       "id": "hera34",
       "name": "Hera34",
       "description": "hera34.xyz — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "23.0.7",
+      "version": "23.0.12",
       "author": "yavuzcan441",
       "supportedTypes": [
-        "movie",
         "tv"
       ],
       "filename": "providers/hera34.js",
