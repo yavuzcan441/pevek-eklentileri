@@ -1,0 +1,6 @@
+build/
+.gradle/
+generated/
+dist/
+local.properties
+test/node_modules/

@@ -1,0 +1,941 @@
+{
+  "search": {
+    "query": "örnek dizi",
+    "items": [
+      {
+        "title": "Örnek Dizi",
+        "url": "{BASE}/dizi/ornek-dizi/",
+        "poster": "https://cdn.test/img/dizi.jpg",
+        "year": 2019
+      },
+      {
+        "title": "Örnek Film",
+        "url": "{BASE}/film/ornek-film/",
+        "poster": "{BASE}/img/film.jpg",
+        "year": 2021
+      }
+    ]
+  },
+  "mainPage": [
+    {
+      "title": "Örnek Film",
+      "url": "{BASE}/film/ornek-film/"
+    },
+    {
+      "title": "Örnek Dizi",
+      "url": "{BASE}/dizi/ornek-dizi/"
+    }
+  ],
+  "film": {
+    "url": "{BASE}/film/ornek-film/",
+    "title": "Örnek Film",
+    "poster": "{BASE}/img/film-big.jpg",
+    "plot": "Bir örnek film.",
+    "year": 2021,
+    "tags": [
+      "Dram",
+      "Gerilim"
+    ],
+    "episodes": [],
+    "streams": [
+      "https://cdn.test/video/1080p/master.m3u8"
+    ],
+    "embeds": [
+      "{BASE}/embed/abc?x=1"
+    ]
+  },
+  "dizi": {
+    "url": "{BASE}/dizi/ornek-dizi/",
+    "title": "Örnek Dizi",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "url": "{BASE}/dizi/ornek-dizi/sezon-1/bolum-1/"
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "url": "{BASE}/dizi/ornek-dizi/sezon-1/bolum-2/"
+      },
+      {
+        "season": 2,
+        "episode": 1,
+        "url": "{BASE}/dizi/ornek-dizi/sezon-2/bolum-1/"
+      }
+    ],
+    "episodeStreams": [
+      "{BASE}/media/s1e1-480p.mp4",
+      "https://cdn2.test/v/720p.mp4"
+    ],
+    "episodeEmbeds": [
+      "{BASE}/embed/xyz"
+    ]
+  },
+  "abs": [
+    [
+      "https://a.com",
+      "x/y",
+      "https://a.com/x/y"
+    ],
+    [
+      "https://a.com/d/e/f.html?q=1",
+      "../g",
+      "https://a.com/d/g"
+    ],
+    [
+      "https://a.com/d/e/",
+      "./h?z=2",
+      "https://a.com/d/e/h?z=2"
+    ],
+    [
+      "https://a.com/d/e/",
+      "?p=3",
+      "https://a.com/d/e/?p=3"
+    ],
+    [
+      "https://a.com/d/",
+      "//b.com/k",
+      "https://b.com/k"
+    ],
+    [
+      "https://a.com/d/",
+      "/root",
+      "https://a.com/root"
+    ],
+    [
+      "{BASE}/x/y/",
+      "mailto:a@b.c",
+      ""
+    ],
+    [
+      "{BASE}/x/y/",
+      "tel:+905551112233",
+      ""
+    ],
+    [
+      "{BASE}/x/y/",
+      "javascript:void(0)",
+      ""
+    ],
+    [
+      "{BASE}/x/y/",
+      "data:image/gif;base64,AAAA",
+      ""
+    ],
+    [
+      "{BASE}/x/y/",
+      "#ust",
+      "#ust"
+    ],
+    [
+      "{BASE}/x/y/",
+      "/z",
+      "{BASE}/z"
+    ],
+    [
+      "{BASE}/x/y/",
+      "w.html",
+      "{BASE}/x/y/w.html"
+    ],
+    [
+      "{BASE}/x/y/",
+      "//cdn.test/a.js",
+      "https://cdn.test/a.js"
+    ]
+  ],
+  "ajaxFilm": {
+    "url": "{BASE}/film/ajax-film/",
+    "streams": [
+      "https://cdn3.test/hls/42/master.m3u8"
+    ],
+    "embeds": [
+      "https://player.test/e/42-1"
+    ]
+  },
+  "hiddenFilm": {
+    "url": "{BASE}/film/gizli-film/",
+    "streams": [
+      "https://cdn9.test/v.mp4",
+      "{BASE}/api/stream/?t=abc"
+    ],
+    "m3u8": [
+      false,
+      true
+    ],
+    "embeds": [
+      "https://www.youtube.com/watch?v=abcdefghijk",
+      "{BASE}/oynat/?t=x"
+    ]
+  },
+  "watchFilm": {
+    "url": "{BASE}/film/izleme-film/",
+    "embeds": [
+      "https://player.test/w/99"
+    ]
+  },
+  "labFilm": {
+    "url": "{BASE}/film/lab-film/",
+    "streams": [
+      "https://cdn.test/packed/master.m3u8",
+      "https://cdn.test/aes/index.m3u8",
+      "https://vd1.cdn.test/video.m3u8?cmd=x&expires=1",
+      "https://cdn.test/fire/master.m3u8?md5=x",
+      "https://cdn.test/api/77/master.m3u8?token=1"
+    ]
+  },
+  "labFilm2": {
+    "url": "{BASE}/film/lab2-film/",
+    "note": "Dood adresindeki 10 karakterlik rastgele ek testte RANDOM10 ile değiştirilir",
+    "streams": [
+      "https://cdn.test/dood/abc~RANDOM10?token=tok9abc",
+      "https://cdn.test/get_video?id=1&expires=2&token=t&stream=1",
+      "https://cdn.test/voe/master.m3u8?t=1",
+      "https://cdn.test/cx/77.m3u8",
+      "https://cdn.test/rv/m.m3u8",
+      "{BASE}/v/abc/123.mp4",
+      "https://cdn.test/mx/v.mp4?s=1"
+    ]
+  },
+  "richFilm": {
+    "url": "{BASE}/film/zengin-film/",
+    "title": "Zengin Film",
+    "year": 2019,
+    "tags": [
+      "Dram",
+      "Gerilim"
+    ],
+    "plot": "Uzun bir özet.",
+    "duration": 125,
+    "rating": 8.2,
+    "actors": [
+      "Ali Veli",
+      "Can Cem"
+    ],
+    "trailer": "https://www.youtube.com/watch?v=zzzzzzzzzz2",
+    "recommendations": [
+      [
+        "Örnek Film",
+        "{BASE}/film/ornek-film/",
+        "https://img.test/ornek.jpg"
+      ],
+      [
+        "Gizli Film",
+        "{BASE}/film/gizli-film/",
+        "https://img.test/gizli.jpg"
+      ]
+    ]
+  },
+  "mirrorFilm": {
+    "url": "{BASE}/film/ayna-film/",
+    "embeds": [
+      "https://player.test/m/1",
+      "https://player.test/m/2"
+    ]
+  },
+  "fetchSearch": {
+    "rule": {
+      "url": "{BASE}/api/ara?q={query}",
+      "item": "a.search-result",
+      "title": "img@alt",
+      "href": "@href",
+      "poster": "img@src",
+      "year": ".year@text",
+      "headers": {
+        "X-Requested-With": "fetch"
+      }
+    },
+    "items": [
+      {
+        "title": "Ara Film",
+        "url": "{BASE}/film/ara-1/",
+        "poster": "https://img.test/a1.webp",
+        "year": 2020
+      },
+      {
+        "title": "Ara Dizi",
+        "url": "{BASE}/film/ara-2/",
+        "poster": "https://img.test/a2.webp",
+        "year": 2018
+      }
+    ]
+  },
+  "jsonSearch": {
+    "rule": {
+      "url": "{BASE}/api/liste?q={query}",
+      "item": ".pevek-item",
+      "title": "a@title",
+      "href": "a@href",
+      "poster": "img@src",
+      "year": ".year@text"
+    },
+    "items": [
+      {
+        "title": "Json Film",
+        "url": "{BASE}/film/json-1/",
+        "poster": "https://img.test/j1.jpg",
+        "year": 2021
+      },
+      {
+        "title": "Json Dizi & Ötesi",
+        "url": "{BASE}/dizi/json-2/",
+        "poster": "https://img.test/j2.jpg",
+        "year": 2019
+      }
+    ]
+  },
+  "adCards": {
+    "rule": {
+      "url": "{BASE}/liste/reklam/?q={query}",
+      "item": "article.item",
+      "title": "h2@text",
+      "href": "a@href",
+      "poster": "img@data-src || img@src"
+    },
+    "items": [
+      {
+        "title": "Iyi Film Bir",
+        "url": "{BASE}/film/iyi-1/",
+        "poster": "https://img.test/iyi1.jpg",
+        "year": null
+      },
+      {
+        "title": "Iyi Film Iki",
+        "url": "{BASE}/film/iyi-2/",
+        "poster": "https://img.test/iyi2.jpg",
+        "year": null
+      },
+      {
+        "title": "Casino Royale",
+        "url": "{BASE}/film/casino-royale/",
+        "poster": "https://img.test/cr.jpg",
+        "year": null
+      }
+    ]
+  },
+  "logoCards": {
+    "rule": {
+      "url": "{BASE}/kanallar/",
+      "item": "li.kanal",
+      "title": "span@text",
+      "href": "a@href"
+    },
+    "items": [
+      {
+        "title": "Kanal A",
+        "url": "{BASE}/kanal/a/",
+        "poster": "{BASE}/img/logo-a.png",
+        "year": null
+      },
+      {
+        "title": "Kanal B",
+        "url": "{BASE}/kanal/b/",
+        "poster": "{BASE}/img/logo-b.png",
+        "year": null
+      },
+      {
+        "title": "Kanal C",
+        "url": "{BASE}/kanal/c/",
+        "poster": "{BASE}/img/logo-c.png",
+        "year": null
+      },
+      {
+        "title": "Kanal D",
+        "url": "{BASE}/kanal/d/",
+        "poster": "{BASE}/img/logo-d.webp",
+        "year": null
+      },
+      {
+        "title": "Kanal E",
+        "url": "{BASE}/kanal/e/",
+        "poster": null,
+        "year": null
+      }
+    ]
+  },
+  "sameSite": [
+    [
+      "www.site.com",
+      "m.site.com",
+      true
+    ],
+    [
+      "cdn.site.com",
+      "site.com",
+      true
+    ],
+    [
+      "site.com",
+      "evil.com",
+      false
+    ],
+    [
+      "a.co.uk",
+      "b.co.uk",
+      false
+    ],
+    [
+      "x.a.co.uk",
+      "a.co.uk",
+      true
+    ],
+    [
+      "127.0.0.1",
+      "127.0.0.1",
+      true
+    ],
+    [
+      "127.0.0.1",
+      "127.0.0.2",
+      false
+    ]
+  ],
+  "adFilm": {
+    "url": "{BASE}/film/reklam-film/",
+    "streams": [
+      "https://cdn.test/movie/720p.mp4",
+      "https://cdn.test/v/preroll-1.mp4"
+    ],
+    "embeds": [
+      "https://player.test/embed/ok1",
+      "https://www.youtube.com/embed/realmovie01"
+    ],
+    "onlyAd": {
+      "url": "{BASE}/film/reklam-tek/",
+      "streams": [],
+      "embeds": []
+    }
+  },
+  "lazyFilm": {
+    "url": "{BASE}/film/tembel-film/",
+    "streams": [],
+    "embeds": [
+      "https://player.test/embed/lazy1",
+      "https://player.test/embed/arr1"
+    ],
+    "directHls": {
+      "url": "{BASE}/yayin/mono.m3u8?kid=1&sign=abc",
+      "streams": [
+        "{BASE}/yayin/mono.m3u8?kid=1&sign=abc"
+      ],
+      "adUrl": "{BASE}/yayin/preroll.m3u8"
+    }
+  },
+  "preferFilm": {
+    "url": "{BASE}/film/coklu-film/",
+    "prefer": [
+      "p2.test",
+      "cdn2.test"
+    ],
+    "baseStreams": [
+      "https://cdn1.test/a/720p.mp4",
+      "https://cdn2.test/b/4k.mp4"
+    ],
+    "baseEmbeds": [
+      "https://p1.test/e/1",
+      "https://p2.test/e/2"
+    ],
+    "streams": [
+      "https://cdn2.test/b/4k.mp4",
+      "https://cdn1.test/a/720p.mp4"
+    ],
+    "embeds": [
+      "https://p2.test/e/2",
+      "https://p1.test/e/1"
+    ],
+    "onlyStreams": [
+      "https://cdn2.test/b/4k.mp4"
+    ],
+    "onlyEmbeds": [
+      "https://p2.test/e/2"
+    ]
+  },
+  "kediFilm": {
+    "url": "{BASE}/film/kedi-film/",
+    "streams": [
+      "https://cdn.test/kedi/master.m3u8"
+    ],
+    "embeds": []
+  },
+  "m3u": {
+    "mainPage": [
+      {
+        "name": "Tümü",
+        "url": "{mainUrl}/liste.m3u",
+        "item": null
+      },
+      {
+        "name": "Haber",
+        "url": "{mainUrl}/liste.m3u",
+        "item": "Haber"
+      },
+      {
+        "name": "Spor",
+        "url": "{mainUrl}/liste.m3u",
+        "item": "Spor"
+      }
+    ],
+    "search": [
+      {
+        "title": "Kanal A HD",
+        "url": "https://stream.test/a/index.m3u8#pevekh=Referer%3Dhttps%253A%252F%252Fref.test%252F%26User-Agent%3DVLC%252F3.0%2520test",
+        "poster": "https://logo.test/a.png",
+        "year": null
+      },
+      {
+        "title": "Kanal B",
+        "url": "https://stream.test/b/live.ts",
+        "poster": "{BASE}/logo/b.png",
+        "year": null
+      },
+      {
+        "title": "Kanal C, Özel",
+        "url": "https://stream.test/c.m3u8#pevekh=User-Agent%3DTest%2520UA%26Referer%3Dhttps%253A%252F%252Fr2.test%252F",
+        "poster": null,
+        "year": null
+      }
+    ],
+    "trtTitles": [
+      "TRT Spor 2"
+    ],
+    "rows": [
+      [
+        "Kanal A HD",
+        "Kanal B",
+        "Kanal C, Özel",
+        "TRT Spor 2",
+        "Logo Yok"
+      ],
+      [
+        "Kanal A HD",
+        "Kanal C, Özel"
+      ],
+      [
+        "Kanal B",
+        "TRT Spor 2"
+      ]
+    ],
+    "links": [
+      {
+        "item": "https://stream.test/a/index.m3u8#pevekh=Referer%3Dhttps%253A%252F%252Fref.test%252F%26User-Agent%3DVLC%252F3.0%2520test",
+        "streams": [
+          {
+            "url": "https://stream.test/a/index.m3u8",
+            "referer": "https://ref.test/",
+            "headers": {
+              "Referer": "https://ref.test/",
+              "User-Agent": "VLC/3.0 test"
+            }
+          }
+        ]
+      },
+      {
+        "item": "https://stream.test/b/live.ts",
+        "streams": [
+          {
+            "url": "https://stream.test/b/live.ts",
+            "referer": null,
+            "headers": {}
+          }
+        ]
+      },
+      {
+        "item": "https://stream.test/c.m3u8#pevekh=User-Agent%3DTest%2520UA%26Referer%3Dhttps%253A%252F%252Fr2.test%252F",
+        "streams": [
+          {
+            "url": "https://stream.test/c.m3u8",
+            "referer": "https://r2.test/",
+            "headers": {
+              "User-Agent": "Test UA",
+              "Referer": "https://r2.test/"
+            }
+          }
+        ]
+      },
+      {
+        "item": "https://stream.test/trt.m3u8",
+        "streams": [
+          {
+            "url": "https://stream.test/trt.m3u8",
+            "referer": null,
+            "headers": {}
+          }
+        ]
+      },
+      {
+        "item": "https://stream.test/logoyok",
+        "streams": [
+          {
+            "url": "https://stream.test/logoyok",
+            "referer": null,
+            "headers": {}
+          }
+        ]
+      }
+    ]
+  },
+  "resolvers": {
+    "coz": {
+      "url": "{BASE}/film/coz-film/",
+      "streams": [
+        "https://cdn.test/be/master.m3u8",
+        "https://cdn.test/cl/a.m3u8",
+        "https://cdn.test/cl/av.m3u8",
+        "https://cdn.test/cl/b.m3u8",
+        "https://cdn.test/cl/hdc.m3u8",
+        "https://cdn.test/cl/hello.m3u8",
+        "https://cdn.test/cl/link.m3u8",
+        "https://cdn.test/cl/rapid.m3u8",
+        "https://cdn.test/cl/v1.m3u8",
+        "https://cdn.test/mail/480.mp4",
+        "https://cdn.test/trstx/k1.m3u8",
+        "https://cdn.test/trstx/k2.m3u8",
+        "https://ha.test/vs/x1",
+        "https://vd.cdn.test/hd.mp4",
+        "https://vd.cdn.test/sd.mp4",
+        "{BASE}/nm.php?v=np1&p=106",
+        "{BASE}/nm.php?v=np2&p=106"
+      ],
+      "embeds": [
+        "{BASE}/embed/be/",
+        "{BASE}/embed/close/",
+        "{BASE}/embed/np/",
+        "{BASE}/embed/okru2/",
+        "{BASE}/embed/seyred/sey123456",
+        "{BASE}/embed/trstx/",
+        "{BASE}/embed/vix/",
+        "{BASE}/video/embed/123"
+      ]
+    },
+    "coz2": {
+      "url": "{BASE}/film/coz2-film/",
+      "streams": [
+        "https://cdn.test/gv/high.m3u8",
+        "https://cdn.test/hps/m.m3u8",
+        "https://cdn.test/moly/m.m3u8",
+        "https://cdn.test/pv/m.m3u8?a=1&b=2",
+        "https://cdn.test/royal/ch5/mono.m3u8",
+        "{BASE}/api/file/pxl12345?download",
+        "{BASE}/api/videos/77/master.m3u8?token=tk1",
+        "{BASE}/hls/core1.m3u8",
+        "{BASE}/vid/sp1.m3u8",
+        "{BASE}/vid/sp1.m3u8?s=2"
+      ],
+      "embeds": [
+        "{BASE}/embed-abcdefgh1234.html",
+        "{BASE}/embed/core/",
+        "{BASE}/embed/hps/?data=hps00001",
+        "{BASE}/embed/pilav/",
+        "{BASE}/embed/royal/?id=ch5",
+        "{BASE}/embed/setplay/",
+        "{BASE}/embed/vp/?video=77",
+        "{BASE}/u/pxl12345",
+        "{BASE}/video/hash123abc"
+      ]
+    },
+    "coz3": {
+      "url": "{BASE}/film/coz3-film/",
+      "streams": [
+        "https://cdn.test/aes/index.m3u8",
+        "https://cdn.test/rv/m.m3u8"
+      ],
+      "embeds": [
+        "{BASE}/embed/aes/",
+        "{BASE}/embed/hex/",
+        "{BASE}/player/king/king.php?wmode=opaque&v=abc",
+        "{BASE}/player/moly/moly.php?wmode=opaque&h=abc"
+      ]
+    },
+    "scx": {
+      "url": "{BASE}/film/scx-film/",
+      "streams": [],
+      "embeds": [
+        "https://player.test/vid/part1",
+        "https://player.test/vx/scx1",
+        "https://player.test/vx/scx2"
+      ]
+    },
+    "pdata": {
+      "url": "{BASE}/film/pdata-film/",
+      "streams": [],
+      "embeds": [
+        "https://player.test/pd/bir",
+        "https://player.test/pd/iki",
+        "https://player.test/pd/uc"
+      ]
+    },
+    "yeni": {
+      "url": "{BASE}/film/yeni/",
+      "streams": [
+        "https://cdn.test/be/master.m3u8",
+        "https://cdn.test/var/a.m3u8",
+        "{BASE}/v/x/1.mp4"
+      ],
+      "embeds": [
+        "{BASE}/embed/behls/",
+        "{BASE}/embed/var/"
+      ]
+    },
+    "nonce": {
+      "url": "{BASE}/film/nonce/",
+      "streams": [
+        "{BASE}/vid/sp1.m3u8",
+        "{BASE}/vid/sp1.m3u8?s=2"
+      ],
+      "embeds": [
+        "{BASE}/embed/setplay/"
+      ]
+    },
+    "setfilm": {
+      "url": "{BASE}/film/setfilm/",
+      "streams": [
+        "{BASE}/vid/sp1.m3u8",
+        "{BASE}/vid/sp1.m3u8?s=2"
+      ],
+      "embeds": [
+        "{BASE}/embed/setplay/"
+      ]
+    },
+    "headers": {
+      "{BASE}/nm.php?v=np1&p=106": {
+        "referer": "{BASE}/embed/np/",
+        "headers": {
+          "Origin": "{BASE}"
+        }
+      },
+      "https://cdn.test/mail/480.mp4": {
+        "referer": "{BASE}/video/embed/123",
+        "headers": {
+          "Origin": "{BASE}",
+          "Cookie": "video_key=vk77"
+        }
+      },
+      "https://cdn.test/gv/high.m3u8": {
+        "referer": "{BASE}/film/coz2-film/",
+        "headers": {
+          "Origin": "{BASE}"
+        }
+      },
+      "https://cdn.test/royal/ch5/mono.m3u8": {
+        "referer": "{BASE}/",
+        "headers": {
+          "Origin": "{BASE}"
+        }
+      }
+    },
+    "live": {
+      "rule": {
+        "url": "{mainUrl}/canli/",
+        "item": "#channel-slider .channel-item, ul.match-list li",
+        "title": "@data-name",
+        "href": "@href",
+        "poster": "img@src"
+      },
+      "items": [
+        [
+          "Kanal 12",
+          "{BASE}/canli/#pevekch=viptv:12",
+          "{BASE}/img/k12.png"
+        ],
+        [
+          "Kanal A",
+          "{BASE}/canli/#pevekch=m3u8:https%3A%2F%2Fcdn.test%2Flive%2Fa.m3u8",
+          "{BASE}/img/ka.png"
+        ],
+        [
+          "Takım A - Takım B Canlı",
+          "{BASE}/canli/#pevekch=vip:mac7",
+          null
+        ]
+      ],
+      "streams": [
+        [
+          {
+            "url": "{BASE}/live/12.m3u8",
+            "referer": "{BASE}/",
+            "headers": {
+              "Origin": "{BASE}",
+              "usertoken": "tok-12",
+              "pl": "TG"
+            }
+          }
+        ],
+        [
+          {
+            "url": "https://cdn.test/live/a.m3u8",
+            "referer": "{BASE}/",
+            "headers": {
+              "Origin": "{BASE}"
+            }
+          }
+        ],
+        [
+          {
+            "url": "{BASE}/live/mac7.m3u8",
+            "referer": "{BASE}/",
+            "headers": {
+              "Origin": "{BASE}",
+              "usertoken": "tok-mac7",
+              "pl": "TG"
+            }
+          }
+        ]
+      ]
+    },
+    "coz5": {
+      "url": "{BASE}/film/coz5-film/",
+      "streams": [
+        "https://cdn.test/ultra/master.m3u8?token=1",
+        "https://cdn.test/ultra/480p/index.m3u8?token=1",
+        "https://cdn.test/vr/master.m3u8",
+        "https://cdn.test/ok/master.m3u8",
+        "https://cdn.test/ok/hd.mp4",
+        "https://cdn.test/ok/sd.mp4",
+        "https://cdn.test/vm/master.m3u8",
+        "https://cdn.test/vh/h3.m3u8",
+        "https://cdn.test/vh/h2.m3u8",
+        "{BASE}/stream/vh/master.m3u8?t=1",
+        "https://cdn.test/tb/master.m3u8",
+        "https://cdn.test/turbo/master.m3u8",
+        "https://cdn7.test/sora/1080000/dUVJcEVuU0w2K1BGQVdqNk9QSTd3QjhtaXEyMUdJKzN3aFg4dkE1MTdVTmxLdUU",
+        "https://cdn8.test/sora/720000/cmVhaWUrNzVNUnVKNVRvVXZ5SnRYdXdobkFWY2V0TzBxNDBTSXRnWGxyNlZjQQ"
+      ],
+      "embeds": [
+        "{BASE}/embed/ultra/xk1234567",
+        "{BASE}/vr/ab12cd34",
+        "{BASE}/videoembed/12345678",
+        "{BASE}/embed-vmolyabc123.html",
+        "{BASE}/e/vhide0001",
+        "{BASE}/embed/turbovid/tv0001",
+        "{BASE}/t/turbo01",
+        "{BASE}/embed/abyss/ab0001"
+      ]
+    },
+    "coz6": {
+      "url": "{BASE}/film/coz6-film/",
+      "streams": [
+        "https://cdn.test/jw/oynat.m3u8",
+        "https://cdn.test/dp/master.m3u8"
+      ],
+      "embeds": [
+        "{BASE}/player/oynat/a1b2c3d4e5",
+        "{BASE}/embed/dizipod/1"
+      ]
+    },
+    "coz7": {
+      "url": "{BASE}/film/coz7-film/",
+      "streams": [
+        "https://live.test/a/a.m3u8?app=web",
+        "https://live.test/b/b.m3u8",
+        "{BASE}/webtv/secure?url=https://live.test/d/d.m3u8",
+        "https://live.test/c/c.m3u8",
+        "https://live.test/d/d.m3u8?st=abc&e=1",
+        "https://live.test/a/a.m3u8?app=web&st=abc&e=1",
+        "https://live.test/b/b.m3u8?st=abc&e=1"
+      ],
+      "embeds": []
+    },
+    "headers18": {
+      "https://cdn.test/ultra/master.m3u8?token=1": { "referer": "{BASE}/", "headers": { "Origin": "{BASE}" } },
+      "https://cdn.test/vr/master.m3u8": { "referer": "{BASE}/", "headers": { "Origin": "{BASE}" } },
+      "https://cdn.test/vm/master.m3u8": { "referer": "{BASE}/", "headers": { "Origin": "{BASE}" } }
+    },
+    "coz4": {
+      "url": "{BASE}/film/coz4-film/",
+      "streams": [
+        "{BASE}/manifests/x/master.txt?verify=1797336000-abc",
+        "https://cdn.test/p8/master.m3u8"
+      ],
+      "embeds": [
+        "{BASE}/embed/fsp/",
+        "https://player.test/vx/src1",
+        "https://player.test/vx/src2",
+        "https://player.test/ep/abc123",
+        "{BASE}/vid/ply/xyz",
+        "https://player.test/vx/enc2",
+        "https://player.test/vx/enc1",
+        "https://player.test/vx/spg1"
+      ]
+    }
+  },
+  "tmdbSearch": {
+    "rule": {
+      "url": "{BASE}/api/tmdb?q={query}",
+      "item": ".pevek-item",
+      "title": "a@title",
+      "href": "a@href",
+      "poster": "img@src",
+      "year": ".year@text"
+    },
+    "items": [
+      {
+        "title": "Matrix",
+        "url": "{BASE}/movie/603",
+        "poster": "https://image.tmdb.org/t/p/w342/abc.jpg",
+        "year": 1999
+      },
+      {
+        "title": "Kırılma",
+        "url": "{BASE}/tv/1396",
+        "poster": "https://image.tmdb.org/t/p/w342/def.jpg",
+        "year": 2008
+      }
+    ]
+  },
+  "tmdbItemUrl": {
+    "rule": {
+      "url": "{BASE}/api/tmdb?q={query}",
+      "item": ".pevek-item",
+      "title": "a@title",
+      "href": "a@href",
+      "poster": "img@src",
+      "year": ".year@text",
+      "itemUrl": "{mainUrl}/watch/{media_type}/{id}"
+    },
+    "items": [
+      {
+        "title": "Matrix",
+        "url": "{BASE}/watch/movie/603",
+        "poster": "https://image.tmdb.org/t/p/w342/abc.jpg",
+        "year": 1999
+      },
+      {
+        "title": "Kırılma",
+        "url": "{BASE}/watch/tv/1396",
+        "poster": "https://image.tmdb.org/t/p/w342/def.jpg",
+        "year": 2008
+      },
+      {
+        "title": "Kişi",
+        "url": "{BASE}/watch/person/9",
+        "poster": null,
+        "year": null
+      }
+    ]
+  },
+  "siteBase": {
+    "mainUrl": "{BASE}/ana",
+    "rule": {
+      "url": "{BASE}/liste/gorece/",
+      "item": ".c",
+      "title": "a@title",
+      "href": "a@href"
+    },
+    "default": [
+      {
+        "title": "Göreli Film",
+        "url": "{BASE}/liste/gorece/film/a/",
+        "poster": null,
+        "year": null
+      }
+    ],
+    "site": [
+      {
+        "title": "Göreli Film",
+        "url": "{BASE}/ana/film/a/",
+        "poster": null,
+        "year": null
+      }
+    ]
+  }
+}

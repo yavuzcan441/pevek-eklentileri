@@ -1,0 +1,12 @@
+{
+  "name": "pevek-engine-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node js-test.mjs"
+  },
+  "devDependencies": {
+    "cheerio": "1.0.0",
+    "crypto-js": "^4.2.0"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "ornektest",
+  "name": "Örnek Test",
+  "mainUrl": "{BASE}",
+  "lang": "tr",
+  "types": [
+    "Movie",
+    "TvSeries"
+  ],
+  "search": {
+    "url": "{mainUrl}/?s={query}",
+    "item": "article.item",
+    "title": "h2@text",
+    "href": "a@href",
+    "poster": "img@data-src || img@src",
+    "year": ".year@text~~(\\d{4})"
+  },
+  "mainPage": [
+    {
+      "name": "Son Eklenenler",
+      "url": "{mainUrl}/page/{page}/"
+    }
+  ],
+  "load": {
+    "year": ".year@text",
+    "tags": ".genres a@text",
+    "episodes": {
+      "item": "ul.episodes li",
+      "href": "a@href",
+      "name": "a@text",
+      "season": "@data-season || a@text~~(\\d+)\\.\\s*Sezon",
+      "episode": "@data-episode || a@text~~(\\d+)\\.\\s*B[öo]l[üu]m",
+      "seasonPages": ".seasons a@href"
+    },
+    "recommendations": {
+      "item": ".benzer .kart"
+    }
+  },
+  "links": {
+    "alternatives": "div.alternates a@href",
+    "ajax": [
+      {
+        "item": "li.dooplay_player_option[data-post]",
+        "url": "{mainUrl}/wp-admin/admin-ajax.php",
+        "method": "POST",
+        "body": "action=doo_player_ajax&post={@data-post}&nume={@data-nume}&type={@data-type}",
+        "result": "embed_url"
+      }
+    ]
+  }
+}

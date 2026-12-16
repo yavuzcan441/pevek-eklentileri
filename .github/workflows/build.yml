@@ -1,0 +1,168 @@
+name: Pêvek derleme
+
+# Uygulama sites/ ya da bundles/ altına tarif yükleyince otomatik çalışır.
+on:
+  push:
+    branches: [main, master]
+    paths-ignore: ['*.md']
+  workflow_dispatch:
+  # Canlı TV akış adresleri (token'lı) eskiyebilir: yalnız canlı tarif varsa 3 saatte bir yenilenir (aşağıda "canli").
+  schedule:
+    - cron: '17 */3 * * *'
+
+concurrency:
+  group: ${{ github.event_name == 'schedule' && 'pevek-canli' || 'pevek-build' }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kaynağı al
+        uses: actions/checkout@v7
+        with:
+          path: src
+
+      - name: Node kur
+        uses: actions/setup-node@v7
+        with:
+          node-version: 20
+
+      - name: Tariflerden eklenti üret
+        working-directory: src
+        run: node tools/generate.mjs
+
+      - name: Motor testleri
+        working-directory: src/test
+        run: |
+          npm install --no-audit --no-fund --silent
+          node js-test.mjs
+          PEVEK_NUVIO_CHEERIO=1 node js-test.mjs
+          for f in ../dist/providers/*.js; do [ -e "$f" ] && node js-test.mjs "$f"; done
+
+      - name: Nuvio canlı TV (Stremio biçimli eklenti) üret
+        # Yalnız canlı/m3u tarifi varsa iş yapar; yoksa hemen çıkar. Başarısız olsa derleme sürer.
+        working-directory: src
+        run: node tools/generate.mjs --live-only || echo "Canlı TV üretilemedi, atlandı"
+
+      - name: Nuvio'yu hemen yayınla
+        # Nuvio eklentileri derleme istemez: CloudStream derlemesini (3-5 dk) beklemeden builds dalına konur.
+        # Eski CloudStream dosyaları (.cs3) bu arada yerinde kalır, son adım onları yeniler.
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          REMOTE="https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code --heads "$REMOTE" builds >/dev/null 2>&1; then
+            git clone -q --depth 1 --branch builds "$REMOTE" early
+          else
+            mkdir early && cd early && git init -q -b builds && git remote add origin "$REMOTE" && cd ..
+          fi
+          cd early
+          cp -r ../src/dist/. .
+          [ -f plugins.json ] || echo '[]' > plugins.json
+          git config user.email "actions@github.com"
+          git config user.name "Pêvek"
+          git add -A
+          git commit -qm "Nuvio ${GITHUB_SHA}" && git push -q origin builds || echo "Nuvio: değişiklik yok"
+
+      - name: JDK 17 kur
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Android SDK'yı bul
+        # GitHub'ın Ubuntu makinelerinde Android SDK hazır kurulu gelir.
+        working-directory: src
+        run: |
+          SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          test -d "$SDK" || { echo "Android SDK bulunamadı"; exit 1; }
+          echo "ANDROID_HOME=$SDK" >> "$GITHUB_ENV"
+          echo "sdk.dir=$SDK" > local.properties
+
+      - name: Gradle kur
+        uses: gradle/actions/setup-gradle@v6
+        with:
+          gradle-version: '8.13'
+
+      - name: CloudStream eklentilerini derle
+        working-directory: src
+        run: |
+          if [ -n "$(ls -A generated 2>/dev/null)" ]; then
+            gradle make makePluginsJson --no-daemon --parallel --build-cache --stacktrace
+          else
+            mkdir -p build && echo '[]' > build/plugins.json
+          fi
+
+      - name: builds dalına yayınla
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          REMOTE="https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code --heads "$REMOTE" builds >/dev/null 2>&1; then
+            git clone -q --depth 1 --branch builds "$REMOTE" builds
+          else
+            mkdir builds && cd builds && git init -q -b builds && git remote add origin "$REMOTE" && cd ..
+          fi
+          cd builds
+          git rm -rq --ignore-unmatch . >/dev/null 2>&1 || true
+          rm -rf ./*
+          cp -r ../src/dist/. .
+          cp ../src/build/plugins.json . 2>/dev/null || echo '[]' > plugins.json
+          find ../src/generated -path '*/build/*.cs3' -exec cp {} . \; 2>/dev/null || true
+          ls -la
+          git config user.email "actions@github.com"
+          git config user.name "Pêvek"
+          git add -A
+          git commit -qm "Derleme ${GITHUB_SHA}" || echo "Değişiklik yok"
+          git push -f origin builds
+
+  # Zamanlanmış yenileme: yalnız canlı tarif varsa çalışır, yoksa ilk adımda çıkar.
+  canli:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kaynağı al
+        uses: actions/checkout@v7
+        with:
+          path: src
+
+      - name: Canlı tarif var mı
+        id: var
+        working-directory: src
+        run: |
+          if ls sites/*.json >/dev/null 2>&1 && grep -lE '"m3u"|"Live"' sites/*.json >/dev/null 2>&1; then
+            echo "canli=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "canli=false" >> "$GITHUB_OUTPUT"
+            echo "Canlı tarif yok, çıkılıyor."
+          fi
+
+      - name: Node kur
+        if: steps.var.outputs.canli == 'true'
+        uses: actions/setup-node@v7
+        with:
+          node-version: 20
+
+      - name: Canlı TV akışlarını yenile
+        if: steps.var.outputs.canli == 'true'
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          (cd src/test && npm install --no-audit --no-fund --silent)
+          cd src
+          node tools/generate.mjs --live-only || { echo "Canlı TV üretilemedi, eski dosyalar kalıyor"; exit 0; }
+          REMOTE="https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git ls-remote --exit-code --heads "$REMOTE" builds >/dev/null 2>&1 || { echo "builds dalı yok, atlandı"; exit 0; }
+          git clone -q --depth 1 --branch builds "$REMOTE" ../builds
+          cd ../builds
+          rm -rf nuvio-live
+          cp -r ../src/dist/nuvio-live .
+          git config user.email "actions@github.com"
+          git config user.name "Pêvek"
+          git add -A
+          git commit -qm "Canlı TV yenileme" && git push -q origin builds || echo "Canlı TV: değişiklik yok"

@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="a" tvg-logo="https://logo.test/a.png" group-title="Haber",Kanal A HD
+#EXTVLCOPT:http-referrer=https://ref.test/
+#EXTVLCOPT:http-user-agent=VLC/3.0 test
+https://stream.test/a/index.m3u8
+#EXTINF:-1 tvg-logo="/logo/b.png" group-title="Spor",Kanal B
+https://stream.test/b/live.ts
+#EXTINF:-1 group-title="Haber",Kanal C, Özel
+https://stream.test/c.m3u8|User-Agent=Test%20UA&Referer=https://r2.test/
+#EXTINF:-1 tvg-name="TRT Spor 2" group-title="Spor",
+https://stream.test/trt.m3u8
+#EXTINF:-1 tvg-logo="data:image/png;base64,AAAA",Logo Yok
+https://stream.test/logoyok

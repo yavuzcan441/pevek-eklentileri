@@ -1,0 +1,1 @@
+(self.TURBOPACK=self.TURBOPACK||[]).push(["chunk",{20:function(e,i,t){let A=async()=>{if(q&&!P){L(!0);try{let i=await fetch(`/api/movies/${e.id}/play`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({sourceId:q.id})}),t=await i.json().catch(()=>null);if(!i.ok||!t?.ok||!t.src)return;E(t.src)}catch{}}};}}]);

@@ -1,0 +1,9 @@
+<!doctype html><html><head><title>Çözücü Film 6</title></head><body>
+<h1>Çözücü Film 6</h1>
+<iframe src="/player/oynat/a1b2c3d4e5"></iframe>
+<div id="episode-player-container" data-post-id="321"></div>
+<script>
+var ajaxurl = "{BASE}/wp/wp-admin/admin-ajax.php";
+function loadEp(id){ fetch(ajaxurl + '?action=get_episode_player&post_id=' + id, {headers:{'X-Requested-With':'XMLHttpRequest'}}); }
+</script>
+</body></html>
