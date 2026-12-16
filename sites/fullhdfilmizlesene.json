@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "id": "fullhdfilmizlesene",
+  "name": "FullHDFilmizlesene",
+  "mainUrl": "https://www.fullhdfilmizlesene.now",
+  "lang": "tr",
+  "types": ["Movie", "TvSeries"],
+  "iconUrl": "",
+  "version": 1,
+  "headers": {},
+  "search": {
+    "url": "{mainUrl}/arama/{query}",
+    "method": "GET",
+    "body": null,
+    "item": "li.film",
+    "title": "[class*=title]@text || h2@text || img@alt",
+    "href": "a@href",
+    "poster": "img@srcset~~^\\s*(\\S+) || source@srcset~~^\\s*(\\S+) || img@src",
+    "year": "span@text~~^\\(?((?:19|20)\\d{2})\\)?$",
+    "base": null,
+    "itemUrl": null,
+    "jsonVar": null,
+    "headers": null
+  },
+  "mainPage": [
+    {
+      "name": "Son Eklenenler",
+      "url": "{mainUrl}/",
+      "item": "div.owl-item"
+    },
+    {
+      "name": "Listeler",
+      "url": "{mainUrl}/film-listeleri",
+      "item": "li.film"
+    },
+    {
+      "name": "Trend Filmler",
+      "url": "{mainUrl}/trend-filmler",
+      "item": "li.film"
+    },
+    {
+      "name": "Popüler Filmler",
+      "url": "{mainUrl}/populer-filmler",
+      "item": "li.film"
+    }
+  ],
+  "load": {
+    "title": "h1@text || meta[property=og:title]@content || title@text",
+    "poster": "meta[property=og:image]@content",
+    "plot": "meta[name=description]@content",
+    "year": null,
+    "tags": null,
+    "episodes": null,
+    "rating": null,
+    "duration": null,
+    "actors": null,
+    "trailer": null,
+    "background": null,
+    "url": null,
+    "recommendations": {
+      "item": "li.film",
+      "title": "[class*=title]@text || h2@text || img@alt",
+      "href": "a@href",
+      "poster": "img@data-srcset~~^\\s*(\\S+) || source@srcset~~^\\s*(\\S+)"
+    }
+  },
+  "links": {
+    "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src",
+    "alternatives": null,
+    "videoRegex": [
+      "(https?://[^\"'\\s<>]+?\\.m3u8[^\"'\\s<>]*)",
+      "(https?://[^\"'\\s<>]+?\\.mp4[^\"'\\s<>]*)",
+      "(?:^|[^\\w-])[\"']?file[\"']?\\s*:\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?(?:streamUrl|stream_url|hls|hlsUrl|hls_url|hlsSrc|videoUrl|video_url|videoSrc|m3u8|playlistUrl|wurl)[\"']?\\s*[:=]\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?src[\"']?\\s*:\\s*[\"']([^\"'\\s]+\\.(?:m3u8|mp4)(?:\\?[^\"'\\s]*)?)[\"']",
+      "fetch\\(\\s*[\"']([^\"']*(?:playback|play|video|stream|source|hls|m3u8|media)[^\"']*)[\"']"
+    ],
+    "followDepth": 2,
+    "referer": null,
+    "useExtractors": true,
+    "capturedHosts": [],
+    "ajax": [],
+    "prefer": [],
+    "only": false,
+    "headers": null,
+    "chain": null,
+    "chainPage": null
+  },
+  "nuvio": {
+    "enabled": true
+  },
+  "liveUrl": null,
+  "m3u": null
+}
