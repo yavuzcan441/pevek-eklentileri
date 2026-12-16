@@ -1,5 +1,28 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
+        "fileHash": "sha256-62fc0dc0b9c51daf9346e69b889c1a49ac83e12f3597c3fc0604ef93a52bf7a7",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/yavuzcan441/pevek-eklentileri",
+        "fileSize": 291607,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "yavuzcan441"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary"
+        ],
+        "version": 23007,
+        "internalName": "FullHDFilmizlesene",
+        "description": "FullHDFilmizlesene (fullhdfilmizlesene.now) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/yavuzcan441/pevek-eklentileri/builds/FullHDFilmizlesene.cs3",
+        "name": "FullHDFilmizlesene"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=file.garden&sz=128",
         "fileHash": "sha256-ad929c10ebe4cd68d6c19752e5142dfafcbe87c1e60242c9c7ed58fc58c4aba9",
         "apiVersion": 1,
