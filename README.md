@@ -12,6 +12,3 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Siteler (2)
 - FullHDFilmizlesene — https://www.fullhdfilmizlesene.now
 - Watched DeaTHLesS Iptv — https://file.garden
-
-## Paketler
-- beinspor: hera34
