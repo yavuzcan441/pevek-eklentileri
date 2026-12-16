@@ -4,9 +4,9 @@
   "name": "SelcukSportsHD",
   "mainUrl": "https://www.selcuksportshda991deb66e.xyz",
   "lang": "tr",
-  "types": ["Live"],
+  "types": ["Live", "Music"],
   "iconUrl": "",
-  "version": 1,
+  "version": 4,
   "headers": {},
   "search": {
     "url": "{mainUrl}/",
