@@ -27,6 +27,27 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "hera34",
+      "name": "Hera34",
+      "description": "hera34.xyz — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "yavuzcan441",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/hera34.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=hera34.xyz&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "watcheddeathlessiptv",
       "name": "Watched DeaTHLesS Iptv",
       "description": "file.garden — Pêvek ile üretildi · Pêvek ile yapılmıştır",
