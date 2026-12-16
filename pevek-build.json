@@ -1,13 +1,12 @@
 {
-  "builtAt": "2026-12-16T19:53:28.115Z",
+  "builtAt": "2026-12-16T19:54:46.472Z",
   "repo": "yavuzcan441/pevek-eklentileri",
-  "sites": 2,
+  "sites": 1,
   "bundles": 0,
   "cloudstreamModules": [
-    "SelcukSportsHD",
     "WatchedDeaTHLesSIptv"
   ],
-  "nuvioProviders": 2,
+  "nuvioProviders": 1,
   "errors": [],
   "nuvioLive": {
     "written": false,

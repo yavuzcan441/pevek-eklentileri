@@ -10,6 +10,5 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/yavuzcan441/pe
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/yavuzcan441/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler
-- **SelcukSportsHD** — https://www.selcuksportshda991deb66e.xyz
 - **Watched DeaTHLesS Iptv** — https://file.garden
 

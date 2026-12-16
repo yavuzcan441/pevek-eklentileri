@@ -5,27 +5,6 @@
   "author": "yavuzcan441",
   "scrapers": [
     {
-      "id": "selcuksportshd",
-      "name": "SelcukSportsHD",
-      "description": "selcuksportshda991deb66e.xyz — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "23.0.4",
-      "author": "yavuzcan441",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/selcuksportshd.js",
-      "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=selcuksportshda991deb66e.xyz&sz=128",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "watcheddeathlessiptv",
       "name": "Watched DeaTHLesS Iptv",
       "description": "file.garden — Pêvek ile üretildi · Pêvek ile yapılmıştır",
