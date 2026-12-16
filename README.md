@@ -9,6 +9,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/yavuzcan441/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (2)
+## Siteler (3)
 - FullHDFilmizlesene — https://www.fullhdfilmizlesene.now
+- Hera34 — http://hera34.xyz:8080
 - Watched DeaTHLesS Iptv — https://file.garden
