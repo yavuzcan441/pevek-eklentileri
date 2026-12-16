@@ -1,17 +1,21 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=hera34.xyz&sz=128",
-        "fileHash": "sha256-86f692ff7656c6c4b7dfa83704cfd7af049e9b0adcad65f70363c2784af2681c",
+        "fileHash": "sha256-ec90b3f1de20fc816b63dce5f43e9a87969918f85af1d82658562c54210921a6",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/yavuzcan441/pevek-eklentileri",
-        "fileSize": 292380,
+        "fileSize": 292459,
         "status": 1,
         "language": "tr",
         "authors": [
             "yavuzcan441"
         ],
         "tvTypes": [
-            "Live"
+            "Live",
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary"
         ],
         "version": 23001,
         "internalName": "BeinsporPaket",
@@ -44,19 +48,23 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=hera34.xyz&sz=128",
-        "fileHash": "sha256-e5f7302d2cded66f260028b5eef8d94558a9592ebdaf88f0dbaa137e8cfdf72f",
+        "fileHash": "sha256-f2fb98fe5dc30fc62d025101210151e1ac9fb0c946faac7ca22037d27bfc9362",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/yavuzcan441/pevek-eklentileri",
-        "fileSize": 292151,
+        "fileSize": 292254,
         "status": 1,
         "language": "tr",
         "authors": [
             "yavuzcan441"
         ],
         "tvTypes": [
-            "Live"
+            "Live",
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary"
         ],
-        "version": 23001,
+        "version": 23007,
         "internalName": "Hera34",
         "description": "Hera34 (hera34.xyz) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/yavuzcan441/pevek-eklentileri/builds/Hera34.cs3",
