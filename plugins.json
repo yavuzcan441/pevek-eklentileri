@@ -1,29 +1,5 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=hera34.xyz&sz=128",
-        "fileHash": "sha256-ec90b3f1de20fc816b63dce5f43e9a87969918f85af1d82658562c54210921a6",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/yavuzcan441/pevek-eklentileri",
-        "fileSize": 292459,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "yavuzcan441"
-        ],
-        "tvTypes": [
-            "Live",
-            "Movie",
-            "TvSeries",
-            "Anime",
-            "Documentary"
-        ],
-        "version": 23001,
-        "internalName": "BeinsporPaket",
-        "description": "1 siteli paket: Hera34 \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/yavuzcan441/pevek-eklentileri/builds/BeinsporPaket.cs3",
-        "name": "BeinsporPaket"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
         "fileHash": "sha256-62fc0dc0b9c51daf9346e69b889c1a49ac83e12f3597c3fc0604ef93a52bf7a7",
         "apiVersion": 1,
@@ -45,30 +21,6 @@
         "description": "FullHDFilmizlesene (fullhdfilmizlesene.now) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/yavuzcan441/pevek-eklentileri/builds/FullHDFilmizlesene.cs3",
         "name": "FullHDFilmizlesene"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=hera34.xyz&sz=128",
-        "fileHash": "sha256-f2fb98fe5dc30fc62d025101210151e1ac9fb0c946faac7ca22037d27bfc9362",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/yavuzcan441/pevek-eklentileri",
-        "fileSize": 292254,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "yavuzcan441"
-        ],
-        "tvTypes": [
-            "Live",
-            "Movie",
-            "TvSeries",
-            "Anime",
-            "Documentary"
-        ],
-        "version": 23007,
-        "internalName": "Hera34",
-        "description": "Hera34 (hera34.xyz) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/yavuzcan441/pevek-eklentileri/builds/Hera34.cs3",
-        "name": "Hera34"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=file.garden&sz=128",
