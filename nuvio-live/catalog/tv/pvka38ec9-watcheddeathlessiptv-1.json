@@ -1,0 +1,5493 @@
+{
+  "metas": [
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d8c8f3ef",
+      "type": "tv",
+      "name": "BEIN SPORTS 1 + |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-1123f18c",
+      "type": "tv",
+      "name": "BEIN SPORTS 1 50 FPS |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-ed5acc5f",
+      "type": "tv",
+      "name": "BEIN SPORTS 1 (720P) |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-45beef97",
+      "type": "tv",
+      "name": "BEIN SPORTS 1 [LIVE DURING EVENTS ONLY] |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-8099bdfa",
+      "type": "tv",
+      "name": "BEIN SPORTS 1 |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d4e0b426",
+      "type": "tv",
+      "name": "BEIN SPORTS 1 H265 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-78a75e8d",
+      "type": "tv",
+      "name": "BEIN SPORTS 1 HD (TURKEY) |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-1bbc8e87",
+      "type": "tv",
+      "name": "BEIN SPORTS 1 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-efedb6cd",
+      "type": "tv",
+      "name": "BEIN SPORTS 2 |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-597e7707",
+      "type": "tv",
+      "name": "BEIN SPORTS 2 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-c85b636a",
+      "type": "tv",
+      "name": "BEIN SPORTS 2 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-17328f87",
+      "type": "tv",
+      "name": "BEIN SPORTS 2 SD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-1f85b15b",
+      "type": "tv",
+      "name": "BEIN SPORTS 2 UHD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-df57c6c9",
+      "type": "tv",
+      "name": "BEIN SPORTS 3 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-f4a1e959",
+      "type": "tv",
+      "name": "BEIN SPORTS 3 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-1c579075",
+      "type": "tv",
+      "name": "BEIN SPORTS 3 SD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-b4d9a6e3",
+      "type": "tv",
+      "name": "BEIN SPORTS 3 UHD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-2f36d310",
+      "type": "tv",
+      "name": "BEIN SPORTS 4K FEED(UYDU) |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-af863d87",
+      "type": "tv",
+      "name": "BEIN SPORTS 5 |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-11150c25",
+      "type": "tv",
+      "name": "BEIN SPORTS 5 FHD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-0cc10c4f",
+      "type": "tv",
+      "name": "BEIN SPORTS 5 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-ebded301",
+      "type": "tv",
+      "name": "BEIN SPORTS 720P FEED |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a527352c",
+      "type": "tv",
+      "name": "BEIN SPORTS 8K FEED |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-418a3c29",
+      "type": "tv",
+      "name": "BEIN SPORTS FEED (OZEL FEED YAYIN) |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-87db6e12",
+      "type": "tv",
+      "name": "BEIN SPORTS HABER |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-f7c4c417",
+      "type": "tv",
+      "name": "BEIN SPORTS HABER |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-5e860dc3",
+      "type": "tv",
+      "name": "BEIN SPORTS HABER HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-e9c1d4b3",
+      "type": "tv",
+      "name": "BEIN SPORTS HABER RAW |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-b4c4d89b",
+      "type": "tv",
+      "name": "BEIN SPORTS MAX 1 |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d5b82159",
+      "type": "tv",
+      "name": "BEIN SPORTS MAX 1 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d9de60fb",
+      "type": "tv",
+      "name": "BEIN SPORTS MAX 1 FHD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-47a3045e",
+      "type": "tv",
+      "name": "BEIN SPORTS MAX 1 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-563ca3b2",
+      "type": "tv",
+      "name": "BEIN SPORTS MAX 2 |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-aec4d4d2",
+      "type": "tv",
+      "name": "BEIN SPORTS MAX 2 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-804340c6",
+      "type": "tv",
+      "name": "BEIN SPORTS MAX 2 FHD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-4f03e25c",
+      "type": "tv",
+      "name": "BEIN SPORTS MAX 2 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-fbb05fab",
+      "type": "tv",
+      "name": "BEIN SPOTS1 SD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-3f981b8f",
+      "type": "tv",
+      "name": "ATV HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-466e55c8",
+      "type": "tv",
+      "name": "A SPOR HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-e19d189e",
+      "type": "tv",
+      "name": "KRT TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-b571952d",
+      "type": "tv",
+      "name": "TRT1 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-8c8cb9d7",
+      "type": "tv",
+      "name": "BEIN SPORTS 3 |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-ce14a726",
+      "type": "tv",
+      "name": "BEIN SPORTS 4 |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d2f48e81",
+      "type": "tv",
+      "name": "TRT SPOR HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-2d1f329c",
+      "type": "tv",
+      "name": "TRT SPOR YILDIZ RAW |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-66b0a86b",
+      "type": "tv",
+      "name": "24 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-55651f5b",
+      "type": "tv",
+      "name": "BEIN SPORTS 4 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-11bdea42",
+      "type": "tv",
+      "name": "BEIN SPORTS 4 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-8bfccd5f",
+      "type": "tv",
+      "name": "BEIN SPORTS 4 UHD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-534d495f",
+      "type": "tv",
+      "name": "TRT SPOR YILDIZ HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-9223c025",
+      "type": "tv",
+      "name": "A HABER HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-138f77f9",
+      "type": "tv",
+      "name": "DISNEY JUNIOR |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-aaa8ded4",
+      "type": "tv",
+      "name": "HABERT RK HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-3b5a44b6",
+      "type": "tv",
+      "name": "HALK TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d98361a5",
+      "type": "tv",
+      "name": "KANAL D HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-9b579f1d",
+      "type": "tv",
+      "name": "LKE TV HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a43653a8",
+      "type": "tv",
+      "name": "M N KA GO |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-135b7d5e",
+      "type": "tv",
+      "name": "M N KA OCUK |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-35ddcaa2",
+      "type": "tv",
+      "name": "MELTEM TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-dc7aa626",
+      "type": "tv",
+      "name": "NATIONAL GEOGRAPHIC HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-36644390",
+      "type": "tv",
+      "name": "NATIONAL GEOGRAPHIC WILD HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-822946e2",
+      "type": "tv",
+      "name": "NTV HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a31c879c",
+      "type": "tv",
+      "name": "TRT SPOR HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a75b0beb",
+      "type": "tv",
+      "name": "BEIN SPORTS 4K FEED(KUTU) |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-632ca74d",
+      "type": "tv",
+      "name": "DINAMIK YESILCAM |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-f87dd4b3",
+      "type": "tv",
+      "name": "FILMBOX YESILCAM |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-6e1aea97",
+      "type": "tv",
+      "name": "TRT SPOR |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-0bb2d4d6",
+      "type": "tv",
+      "name": "TRT SPOR FHD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-07b10d10",
+      "type": "tv",
+      "name": "TRT SPOR RAW |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-aa91d932",
+      "type": "tv",
+      "name": "TRT SPOR YILDIZ |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-6a0709ff",
+      "type": "tv",
+      "name": "TRT SPOR YILDIZ HEVC |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-dc1faeb7",
+      "type": "tv",
+      "name": "24 HABER HD+ SD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-3c73aefa",
+      "type": "tv",
+      "name": "24 KITCHEN |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-1a254ef3",
+      "type": "tv",
+      "name": "24 KITCHEN |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-ee872684",
+      "type": "tv",
+      "name": "24 KITCHEN HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-4fbe2bf4",
+      "type": "tv",
+      "name": "24 RAW |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-f4dd788a",
+      "type": "tv",
+      "name": "24 TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-4cbcbfa0",
+      "type": "tv",
+      "name": "360 |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-43ad09f1",
+      "type": "tv",
+      "name": "360 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-da93c6a4",
+      "type": "tv",
+      "name": "360 PLUS |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-5edc06fe",
+      "type": "tv",
+      "name": "360 RAW |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d64e89e1",
+      "type": "tv",
+      "name": "24 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-eb82f601",
+      "type": "tv",
+      "name": "360 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a4da2e81",
+      "type": "tv",
+      "name": "A PARA HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-6a609d99",
+      "type": "tv",
+      "name": "A2 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d5e15e5d",
+      "type": "tv",
+      "name": "AK T TV HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d2acf7d3",
+      "type": "tv",
+      "name": "BABYTV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-4cd973ad",
+      "type": "tv",
+      "name": "BENG T RK |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a74c34ab",
+      "type": "tv",
+      "name": "BEYAZ TV HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-12d440fe",
+      "type": "tv",
+      "name": "BLOOMBERG HT HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-fb3e65f0",
+      "type": "tv",
+      "name": "FOX HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-efce2c69",
+      "type": "tv",
+      "name": "S NEMA 1002 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-050a6243",
+      "type": "tv",
+      "name": "S NEMA A LE HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-0ee3cb11",
+      "type": "tv",
+      "name": "S NEMA TV HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-75c51457",
+      "type": "tv",
+      "name": "S NEMA YERL HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d273eebc",
+      "type": "tv",
+      "name": "SHOW TV HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-027901bc",
+      "type": "tv",
+      "name": "STAR TV HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-e4f25f51",
+      "type": "tv",
+      "name": "TRT 2 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-fc4d3249",
+      "type": "tv",
+      "name": "TRT 3 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-58f933cf",
+      "type": "tv",
+      "name": "TRT BELGESEL HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-34849393",
+      "type": "tv",
+      "name": "TRT HABER HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-b3bccfe6",
+      "type": "tv",
+      "name": "TRT KURD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-297d4aa6",
+      "type": "tv",
+      "name": "TRT OCUK HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-ac5db160",
+      "type": "tv",
+      "name": "A HABER HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-6bcb48b9",
+      "type": "tv",
+      "name": "A HABER HEVC |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a692b24c",
+      "type": "tv",
+      "name": "A HABER RAW |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-05504e9f",
+      "type": "tv",
+      "name": "TRT 1 4K |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-c41775fc",
+      "type": "tv",
+      "name": "TRT SPOR |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-70f3a8bf",
+      "type": "tv",
+      "name": "YESILCAM 1 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-85d59b4d",
+      "type": "tv",
+      "name": "YESILCAM 3 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-2d4bf284",
+      "type": "tv",
+      "name": "CARTOON NETWORK |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a53cfc69",
+      "type": "tv",
+      "name": "DISCOVERY CHANNEL HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-1245b6ad",
+      "type": "tv",
+      "name": "DMAX HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-0e7594f0",
+      "type": "tv",
+      "name": "DUCK TV HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-6ea5f3e3",
+      "type": "tv",
+      "name": "EDGE SPORT |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-1b50e53f",
+      "type": "tv",
+      "name": "ENGLISH CLUB TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-41f1b173",
+      "type": "tv",
+      "name": "EPIC DRAMA |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-69e68981",
+      "type": "tv",
+      "name": "EUROSPORT 2 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-88f0bcb1",
+      "type": "tv",
+      "name": "EXXEN TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-98243d48",
+      "type": "tv",
+      "name": "FB TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-6f37f3d0",
+      "type": "tv",
+      "name": "FLASH TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-cdd807ba",
+      "type": "tv",
+      "name": "FX HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-8d9b3599",
+      "type": "tv",
+      "name": "LOVE NATURE HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-1dd47279",
+      "type": "tv",
+      "name": "NBA TV HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-417f5e14",
+      "type": "tv",
+      "name": "NICKTOONS |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-9b6e1a37",
+      "type": "tv",
+      "name": "NR1 DAMAR HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-092a04f2",
+      "type": "tv",
+      "name": "NUMBER1 TURK HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-cad43a21",
+      "type": "tv",
+      "name": "NUMBER1 TV HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-27c36193",
+      "type": "tv",
+      "name": "POWER TURK HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-41751b31",
+      "type": "tv",
+      "name": "POWER TV HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a27bee98",
+      "type": "tv",
+      "name": "S NEMA A LE 2 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-0d6d6b23",
+      "type": "tv",
+      "name": "BEIN SERIES 1 |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a4898544",
+      "type": "tv",
+      "name": "BEIN SERIES 2 |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-8281566a",
+      "type": "tv",
+      "name": "BEIN SERIES 3 |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-0ff9bb18",
+      "type": "tv",
+      "name": "BEIN SERIES 4 |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-977faffe",
+      "type": "tv",
+      "name": "BEIN SPORTS 1 (720PFEED) |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-4f6eb68c",
+      "type": "tv",
+      "name": "BEYAZ TV FHD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-04a7e6e0",
+      "type": "tv",
+      "name": "BEYAZ TV HEVC |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-93348a8d",
+      "type": "tv",
+      "name": "CNN T RK HD+ SD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-e42e3233",
+      "type": "tv",
+      "name": "CNN T RK HEVC |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-8c978de6",
+      "type": "tv",
+      "name": "CNN T RK RAW |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-951ee782",
+      "type": "tv",
+      "name": "CNN TURK |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-579ee779",
+      "type": "tv",
+      "name": "CNN TURK HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-ad29f085",
+      "type": "tv",
+      "name": "GLOBAL BOX KEMAL SUNAL |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-c931c437",
+      "type": "tv",
+      "name": "KANAL D FHD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-3b661a1e",
+      "type": "tv",
+      "name": "STAR TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-17651307",
+      "type": "tv",
+      "name": "TRT2 RAW |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-2ae83d17",
+      "type": "tv",
+      "name": "YESILCAM 2 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-30c95027",
+      "type": "tv",
+      "name": "HABER GLOBAL HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-072692ba",
+      "type": "tv",
+      "name": "S NEMA KOMED HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-db730acb",
+      "type": "tv",
+      "name": "S NEMA TV 1001 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-b0de03c7",
+      "type": "tv",
+      "name": "S NEMA TV 2 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-86d36ac6",
+      "type": "tv",
+      "name": "S NEMA TV AKS YON HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-320fd309",
+      "type": "tv",
+      "name": "S NEMA YERL 2 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-46c322fd",
+      "type": "tv",
+      "name": "S SPORT |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-07d58795",
+      "type": "tv",
+      "name": "S SPORT 2 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-5b4ec29d",
+      "type": "tv",
+      "name": "SPORTS TV HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-3bf39d50",
+      "type": "tv",
+      "name": "TELE1 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-9ecdec93",
+      "type": "tv",
+      "name": "TEVE2 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-76e72b44",
+      "type": "tv",
+      "name": "TGRT HABER HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-220b9354",
+      "type": "tv",
+      "name": "TJK TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-84f41053",
+      "type": "tv",
+      "name": "TRT AVAZ |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-8f282e71",
+      "type": "tv",
+      "name": "TRT M Z K |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d5c2ad96",
+      "type": "tv",
+      "name": "TRT SPOR YILDIZ |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d9e5f78d",
+      "type": "tv",
+      "name": "TV100 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-9006c4c9",
+      "type": "tv",
+      "name": "TV8 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-ae6ba5b4",
+      "type": "tv",
+      "name": "TV8,5 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-348b3cbe",
+      "type": "tv",
+      "name": "TVNET HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-b74fb88b",
+      "type": "tv",
+      "name": "ULUSAL KANAL |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-b9628b4e",
+      "type": "tv",
+      "name": "VIASAT HISTORY HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-482a4a67",
+      "type": "tv",
+      "name": "64 KARE ULKESI |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-8b9d4990",
+      "type": "tv",
+      "name": "A HABER |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-5fe0b155",
+      "type": "tv",
+      "name": "A HABER |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-c645d8ca",
+      "type": "tv",
+      "name": "A NEWS |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-2bb546b1",
+      "type": "tv",
+      "name": "A NEWS |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-68690f33",
+      "type": "tv",
+      "name": "A NEWS HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-2f88ce2e",
+      "type": "tv",
+      "name": "A NEWS RAW |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-4b62022a",
+      "type": "tv",
+      "name": "A PARA |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-f5507dce",
+      "type": "tv",
+      "name": "A PARA RAW |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-77281bcc",
+      "type": "tv",
+      "name": "A SPOR |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-ef429931",
+      "type": "tv",
+      "name": "A SPOR |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-f3b56afd",
+      "type": "tv",
+      "name": "A SPOR FHD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-8e9b7d64",
+      "type": "tv",
+      "name": "A SPOR HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d11b270e",
+      "type": "tv",
+      "name": "A SPOR HEVC |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-0c493e30",
+      "type": "tv",
+      "name": "A SPOR RAW |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-70c1f63c",
+      "type": "tv",
+      "name": "A2 |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-3ab61f61",
+      "type": "tv",
+      "name": "A2 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-bdd39f1b",
+      "type": "tv",
+      "name": "A2 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-78e44d7c",
+      "type": "tv",
+      "name": "A2 HEVC |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-75c6ee06",
+      "type": "tv",
+      "name": "A2 RAW |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-98a0bb22",
+      "type": "tv",
+      "name": "A2 TV SD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-ec4d408e",
+      "type": "tv",
+      "name": "ADA TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-8874c51a",
+      "type": "tv",
+      "name": "ADA TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-82431b20",
+      "type": "tv",
+      "name": "ADANA TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-1eb4a88d",
+      "type": "tv",
+      "name": "ADANA TV A |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-bbd9dd41",
+      "type": "tv",
+      "name": "ADIBESA MASALLARI |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-b26ba8c7",
+      "type": "tv",
+      "name": "ADIYAMAN MERCAN TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-19d69e87",
+      "type": "tv",
+      "name": "AFYON TURK |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-df8f4b41",
+      "type": "tv",
+      "name": "AFYON TURK |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d0569027",
+      "type": "tv",
+      "name": "AGRO TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-59280b24",
+      "type": "tv",
+      "name": "AKILLI TAVSAN MOMO |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-cfb7d73e",
+      "type": "tv",
+      "name": "AKIT TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-87afb3dc",
+      "type": "tv",
+      "name": "AKIT TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-db16edc0",
+      "type": "tv",
+      "name": "AKIT TV |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-4b6682c3",
+      "type": "tv",
+      "name": "AKLILI TV |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-079614c2",
+      "type": "tv",
+      "name": "AKSARAY KANAL 68 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-7482e5b8",
+      "type": "tv",
+      "name": "AKSU TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-eeaa5995",
+      "type": "tv",
+      "name": "AKSU TV K MARAS |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-5a1e125c",
+      "type": "tv",
+      "name": "AKUSTIK |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-95051dac",
+      "type": "tv",
+      "name": "ALEM FM RADYOLAND |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a9627a34",
+      "type": "tv",
+      "name": "ALEM RADYO |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-6aae938e",
+      "type": "tv",
+      "name": "ALTAS TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-e20ff043",
+      "type": "tv",
+      "name": "ALTAS TV ORDU |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-951087cc",
+      "type": "tv",
+      "name": "ALVIN |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-7a5c0b80",
+      "type": "tv",
+      "name": "AMADEUS TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-b3cbf47a",
+      "type": "tv",
+      "name": "ANADOLU DERNEK |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-2a65c5a6",
+      "type": "tv",
+      "name": "ANADOLU DERNEK TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-3fbeb9f6",
+      "type": "tv",
+      "name": "ANADOLU DERNEK TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-c69f5595",
+      "type": "tv",
+      "name": "ANADOLU TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-18df2ce6",
+      "type": "tv",
+      "name": "ANAKKALE BOÄžAZ TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-5ed3cbfc",
+      "type": "tv",
+      "name": "ANAKKALE TON TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-12fd163f",
+      "type": "tv",
+      "name": "ANGRY BIRDS |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-2cba0403",
+      "type": "tv",
+      "name": "ANIMAL PLANET |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-f3cb36c9",
+      "type": "tv",
+      "name": "ANIMAL PLANET HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-8d1b9628",
+      "type": "tv",
+      "name": "ANIMATION 1 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-fbc26a19",
+      "type": "tv",
+      "name": "ANIMAUX |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a886dbef",
+      "type": "tv",
+      "name": "ANKA TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d8748b36",
+      "type": "tv",
+      "name": "ANKARA T RKIYEM TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-7c637372",
+      "type": "tv",
+      "name": "ANLIURFA KANAL URFA |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a0cb9ee7",
+      "type": "tv",
+      "name": "ANTALYA KANAL V |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-f8fa873b",
+      "type": "tv",
+      "name": "APARA HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-74ff2142",
+      "type": "tv",
+      "name": "ARAS TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-eddd2588",
+      "type": "tv",
+      "name": "ARTI TV |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-c8450aa6",
+      "type": "tv",
+      "name": "AS TV BURSA |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-5a788bff",
+      "type": "tv",
+      "name": "AS TV BURSA |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-f206b3fb",
+      "type": "tv",
+      "name": "ASLAN TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-376f93d7",
+      "type": "tv",
+      "name": "ATV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-40205a36",
+      "type": "tv",
+      "name": "ATV |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a0c58da4",
+      "type": "tv",
+      "name": "ATV ALANYA |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d26bb2a7",
+      "type": "tv",
+      "name": "ATV AVRUPA |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a1a534ea",
+      "type": "tv",
+      "name": "ATV EUROPA |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-89e8edb2",
+      "type": "tv",
+      "name": "ATV FHD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-9d386897",
+      "type": "tv",
+      "name": "ATV HD (H265) |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-df89038a",
+      "type": "tv",
+      "name": "ATV HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-450ff693",
+      "type": "tv",
+      "name": "ATV HEVC |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-996b93d5",
+      "type": "tv",
+      "name": "ATV PARA |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a61c8f2e",
+      "type": "tv",
+      "name": "ATV RAW |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-3a5c6da4",
+      "type": "tv",
+      "name": "ATV SD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-55272719",
+      "type": "tv",
+      "name": "AV TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-3602cffc",
+      "type": "tv",
+      "name": "AV TV |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-0d7cb782",
+      "type": "tv",
+      "name": "BABA RADYO ARABESK |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-352d5978",
+      "type": "tv",
+      "name": "BABY NILOYA |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-8c556435",
+      "type": "tv",
+      "name": "BABY TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-2f2eea8a",
+      "type": "tv",
+      "name": "BABY TV |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d129c640",
+      "type": "tv",
+      "name": "BABY TV HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d3183546",
+      "type": "tv",
+      "name": "BARBAROS TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-340f6d42",
+      "type": "tv",
+      "name": "BARBIE ANIMATION 2 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-3c012088",
+      "type": "tv",
+      "name": "BBC CBEEBIES TV |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-dceab41e",
+      "type": "tv",
+      "name": "BBC EARTH |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d0e11de7",
+      "type": "tv",
+      "name": "BBC EARTH |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-87a3bd29",
+      "type": "tv",
+      "name": "BBC EARTH HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-98378622",
+      "type": "tv",
+      "name": "BEIN 1 FEED (720P) |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-4bb6be6c",
+      "type": "tv",
+      "name": "BEIN 1 SD (360P) |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-972fb5d2",
+      "type": "tv",
+      "name": "BEIN 1 SD (480P) |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-f9184939",
+      "type": "tv",
+      "name": "BEIN BOX OFFICE 1 |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d7f60629",
+      "type": "tv",
+      "name": "BEIN BOX OFFICE 1 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-e8310914",
+      "type": "tv",
+      "name": "BEIN BOX OFFICE 2 |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-179a201f",
+      "type": "tv",
+      "name": "BEIN BOX OFFICE 2 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-c2e5aad9",
+      "type": "tv",
+      "name": "BEIN BOX OFFICE 3 |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-19e72e6b",
+      "type": "tv",
+      "name": "BEIN BOX OFFICE 3 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-1ad0d13f",
+      "type": "tv",
+      "name": "BEIN BOX OFFICE TURK |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-cb5dd067",
+      "type": "tv",
+      "name": "BEIN GURME |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-b52cf9f9",
+      "type": "tv",
+      "name": "BEIN GURME |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-b3c961a1",
+      "type": "tv",
+      "name": "BEIN GURME HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-e99466fa",
+      "type": "tv",
+      "name": "BEIN IZ |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-50c92626",
+      "type": "tv",
+      "name": "BEIN IZ TV |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-6a46108a",
+      "type": "tv",
+      "name": "BEIN MOVIES ACTION |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-4f693454",
+      "type": "tv",
+      "name": "BEIN MOVIES ACTION |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-cd407edc",
+      "type": "tv",
+      "name": "BEIN MOVIES ACTION 2 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-506ce79c",
+      "type": "tv",
+      "name": "BEIN MOVIES FAMILY |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-37a2452a",
+      "type": "tv",
+      "name": "BEIN MOVIES FAMILY |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-fd23b857",
+      "type": "tv",
+      "name": "BEIN MOVIES PREMIERE |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-c5a5ca23",
+      "type": "tv",
+      "name": "BEIN MOVIES PREMIERE |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-cb89c457",
+      "type": "tv",
+      "name": "BEIN MOVIES PREMIERE 2 |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-e37c01ba",
+      "type": "tv",
+      "name": "BEIN MOVIES PREMIERE 2 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-2b805005",
+      "type": "tv",
+      "name": "BEIN MOVIES STARS |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-7ef2a09e",
+      "type": "tv",
+      "name": "BEIN MOVIES STARS |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-1a245d95",
+      "type": "tv",
+      "name": "BEIN MOVIES TURK |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-36170cd2",
+      "type": "tv",
+      "name": "BEIN MOVIES TURK |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-5ab5dda4",
+      "type": "tv",
+      "name": "BEIN SERIES COMEDY |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-ced90776",
+      "type": "tv",
+      "name": "BEIN SERIES COMEDY |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d02fe6fa",
+      "type": "tv",
+      "name": "BEIN SERIES DRAMA |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a52eb555",
+      "type": "tv",
+      "name": "BEIN SERIES DRAMA |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-f7411678",
+      "type": "tv",
+      "name": "BEIN SERIES SCI-FI |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-8c18cdf7",
+      "type": "tv",
+      "name": "BEIN SERIES VICE |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-dda8f0ac",
+      "type": "tv",
+      "name": "BEN 10 TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d953b317",
+      "type": "tv",
+      "name": "BENGU TURK |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-47d48b61",
+      "type": "tv",
+      "name": "BENGUTURK |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-e3fb8719",
+      "type": "tv",
+      "name": "BERAT TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-08b97aa2",
+      "type": "tv",
+      "name": "BEST AKSIYON |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-0f86d8d1",
+      "type": "tv",
+      "name": "BEST ANIMASYON |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-5dd89786",
+      "type": "tv",
+      "name": "BEST BILIMKURGU |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-32f0edd9",
+      "type": "tv",
+      "name": "BEST DRAM |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-b2325587",
+      "type": "tv",
+      "name": "BEST FM T RK E POP |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-ecadbcbf",
+      "type": "tv",
+      "name": "BEST HABABAM SINIFI |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-fd0cda76",
+      "type": "tv",
+      "name": "BEST IMBD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-5bd731c4",
+      "type": "tv",
+      "name": "BEST KOMEDI |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-6b741492",
+      "type": "tv",
+      "name": "BEST KORKU |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-87451016",
+      "type": "tv",
+      "name": "BEST LOCA 2 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-7db272cd",
+      "type": "tv",
+      "name": "BEST LOCA 3 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-9094518e",
+      "type": "tv",
+      "name": "BEST NETFLIX |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-95db5ad5",
+      "type": "tv",
+      "name": "BEST SALON 1 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-f61ebe6a",
+      "type": "tv",
+      "name": "BEST SALON 2 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-69f5beee",
+      "type": "tv",
+      "name": "BEST SALON 3 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-e50bef31",
+      "type": "tv",
+      "name": "BEST SAVAS |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-f1a0e9a4",
+      "type": "tv",
+      "name": "BEST TURK |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d752b503",
+      "type": "tv",
+      "name": "BEST WESTERN |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-293d4413",
+      "type": "tv",
+      "name": "BEST YESILCAM |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-aae39319",
+      "type": "tv",
+      "name": "BEYAZ HD+ SD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-ac111b26",
+      "type": "tv",
+      "name": "BEYAZ TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-35d8dc59",
+      "type": "tv",
+      "name": "BEYAZ TV |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-0c0ff356",
+      "type": "tv",
+      "name": "BEYAZ TV HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-84dcfce4",
+      "type": "tv",
+      "name": "BEYAZ TV RAW |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-43b7f133",
+      "type": "tv",
+      "name": "BEYKENT TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-c2bfd52b",
+      "type": "tv",
+      "name": "BILGILENDIRME |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a6dcfd84",
+      "type": "tv",
+      "name": "BLOOMBERG |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-4ad2d96e",
+      "type": "tv",
+      "name": "BLOOMBERG HT |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-7e8c9430",
+      "type": "tv",
+      "name": "BLOOMBERG HT HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-c1a806bd",
+      "type": "tv",
+      "name": "BLOOMBERG HT HD+ SD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-72b1fd8b",
+      "type": "tv",
+      "name": "BLOOMBERGHT HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-54190579",
+      "type": "tv",
+      "name": "BLOOMBERGHT RAW |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-4f8605fd",
+      "type": "tv",
+      "name": "BOOBA TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-df7775bb",
+      "type": "tv",
+      "name": "BOOMERANG |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-82790ad9",
+      "type": "tv",
+      "name": "BOOMERANG HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-c4287d3a",
+      "type": "tv",
+      "name": "BRT 1 |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-9b66c146",
+      "type": "tv",
+      "name": "BRT 1 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-1dd273bb",
+      "type": "tv",
+      "name": "BRT 1 RAW |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-422ed1aa",
+      "type": "tv",
+      "name": "BRT 2 |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-cc7b3dd3",
+      "type": "tv",
+      "name": "BRT 2 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-ad592621",
+      "type": "tv",
+      "name": "BRT 2 RAW |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d7bf9a0e",
+      "type": "tv",
+      "name": "BRT 3 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-f72509b0",
+      "type": "tv",
+      "name": "BRTV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a0a76d98",
+      "type": "tv",
+      "name": "BULMACA KULESI |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-ca194448",
+      "type": "tv",
+      "name": "CAILLOU |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-4054d54b",
+      "type": "tv",
+      "name": "CAILLOU TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-5a6c643f",
+      "type": "tv",
+      "name": "CAILLOU TV |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-28e97d4a",
+      "type": "tv",
+      "name": "CAN TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-f03da6a0",
+      "type": "tv",
+      "name": "CAN TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-6ff9c82e",
+      "type": "tv",
+      "name": "CAN TV |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-70c66b47",
+      "type": "tv",
+      "name": "CANIM KARDESIM TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-49e53014",
+      "type": "tv",
+      "name": "CARTOON NETWORK |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-2c79c3e9",
+      "type": "tv",
+      "name": "CARTOON NETWORK |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-1117c4d1",
+      "type": "tv",
+      "name": "CARTOON NETWORK HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-54f07cce",
+      "type": "tv",
+      "name": "CAY TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-cc40229b",
+      "type": "tv",
+      "name": "CAY TV |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-969e8363",
+      "type": "tv",
+      "name": "CBEEBIES |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-769c343f",
+      "type": "tv",
+      "name": "CBEEBIES HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-0db7e824",
+      "type": "tv",
+      "name": "CEKMEKOY TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-bd2b4c78",
+      "type": "tv",
+      "name": "CEM TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-cd8cfc57",
+      "type": "tv",
+      "name": "CEM TV |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a592ba96",
+      "type": "tv",
+      "name": "CHASSE & PECHE |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-6815af43",
+      "type": "tv",
+      "name": "CHASSE ET PECHE |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-bef9f18d",
+      "type": "tv",
+      "name": "CIFTCI TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-437bbcee",
+      "type": "tv",
+      "name": "CIFTCI TV |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-92d3fe24",
+      "type": "tv",
+      "name": "CILGIN ORMAN TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d6be366d",
+      "type": "tv",
+      "name": "CINE 1 |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-5f37aba2",
+      "type": "tv",
+      "name": "CNN TURK |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-fa8de80c",
+      "type": "tv",
+      "name": "COCUK 1 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-e24b0c4f",
+      "type": "tv",
+      "name": "COCUK 2 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-177097a8",
+      "type": "tv",
+      "name": "COCUK 3 HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-8aa7d015",
+      "type": "tv",
+      "name": "Ã‡OCUK SMART |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-863923a0",
+      "type": "tv",
+      "name": "D Äž N TV (GERMANY) |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-83c972e4",
+      "type": "tv",
+      "name": "DA VINC KIDS HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-018faf52",
+      "type": "tv",
+      "name": "DA VINCI |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a844c28e",
+      "type": "tv",
+      "name": "DA VINCI LEARNING |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-bc4c4ae3",
+      "type": "tv",
+      "name": "DEHA TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-6a8f4a97",
+      "type": "tv",
+      "name": "DEHA TV |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-291ac50a",
+      "type": "tv",
+      "name": "DENIZ POSTASI TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-ff5b3ded",
+      "type": "tv",
+      "name": "DENIZLI DEHA TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d9a25c19",
+      "type": "tv",
+      "name": "DIGI MAX 1 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-2d629b68",
+      "type": "tv",
+      "name": "DIGI MAX 2 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-255eeb51",
+      "type": "tv",
+      "name": "DIM TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-bbf9f9d3",
+      "type": "tv",
+      "name": "DINAMIK AKSIYON |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-18798c4c",
+      "type": "tv",
+      "name": "DINAMIK ANIMASYON |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-5dd9f19a",
+      "type": "tv",
+      "name": "DINAMIK BILIMKURGU |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-83060dab",
+      "type": "tv",
+      "name": "DINAMIK DRAM |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-59a2ba42",
+      "type": "tv",
+      "name": "DINAMIK HABABAM SINIFI |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-5e791d53",
+      "type": "tv",
+      "name": "DINAMIK IMBD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-366e1ee2",
+      "type": "tv",
+      "name": "DINAMIK KEMAL SUNAL |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-bba7ca63",
+      "type": "tv",
+      "name": "DINAMIK KOMEDI |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-c78b826c",
+      "type": "tv",
+      "name": "DINAMIK KORKU |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-eedcc65f",
+      "type": "tv",
+      "name": "DINAMIK LOCA-1 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-6a49b149",
+      "type": "tv",
+      "name": "DINAMIK LOCA-2 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-3830b542",
+      "type": "tv",
+      "name": "DINAMIK LOCA-3 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-e68a0e21",
+      "type": "tv",
+      "name": "DINAMIK MARVEL |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-65ef46ca",
+      "type": "tv",
+      "name": "DINAMIK SALON 1 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-18769c2d",
+      "type": "tv",
+      "name": "DINAMIK SALON 10 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-2ca3c8e5",
+      "type": "tv",
+      "name": "DINAMIK SALON 2 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-af0a74fe",
+      "type": "tv",
+      "name": "DINAMIK SALON 3 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-40dbfa43",
+      "type": "tv",
+      "name": "DINAMIK SALON 4 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-e01f8208",
+      "type": "tv",
+      "name": "DINAMIK SALON 5 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-b1ecee41",
+      "type": "tv",
+      "name": "DINAMIK SALON 6 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-3d66cae1",
+      "type": "tv",
+      "name": "DINAMIK SALON 7 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-809b9ec5",
+      "type": "tv",
+      "name": "DINAMIK SALON 8 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-10920277",
+      "type": "tv",
+      "name": "DINAMIK SALON 9 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-91245879",
+      "type": "tv",
+      "name": "DINAMIK SAVAS |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-b273923c",
+      "type": "tv",
+      "name": "DINAMIK SENER SEN |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-6334355b",
+      "type": "tv",
+      "name": "DINAMIK TURK |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-1f91a765",
+      "type": "tv",
+      "name": "DINAMIK UZAKDOGU |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-ed9f03dc",
+      "type": "tv",
+      "name": "DINAMIK VIZYON |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-869153ab",
+      "type": "tv",
+      "name": "DINAMIK WESTERN |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-f41c5764",
+      "type": "tv",
+      "name": "DISCOVERY CHANNEL |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-6928ed9d",
+      "type": "tv",
+      "name": "DISCOVERY CHANNEL HD+ |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-b3db0d52",
+      "type": "tv",
+      "name": "DISCOVERY ID |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-2d53ef08",
+      "type": "tv",
+      "name": "DISCOVERY ID |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a62f97e8",
+      "type": "tv",
+      "name": "DISCOVERY IDX HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-c7967975",
+      "type": "tv",
+      "name": "DISCOVERY SCIENCE |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-993acdb6",
+      "type": "tv",
+      "name": "DISCOVERY SCIENCE HD+ |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-229cf489",
+      "type": "tv",
+      "name": "DISCOVERY WORLD |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-9a2c6c89",
+      "type": "tv",
+      "name": "DISNEY CHANNEL |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-da755cf0",
+      "type": "tv",
+      "name": "DISNEY CHANNEL HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-4516ade9",
+      "type": "tv",
+      "name": "DISNEY JR |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-6415993b",
+      "type": "tv",
+      "name": "DISNEY JR HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-ecea5fc0",
+      "type": "tv",
+      "name": "DISNEY JR HD+ |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-28bba6d6",
+      "type": "tv",
+      "name": "DISNEY XD HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-8031c226",
+      "type": "tv",
+      "name": "DIYANET TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-4e08a1d2",
+      "type": "tv",
+      "name": "DIYANET TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-f984c2a0",
+      "type": "tv",
+      "name": "DIZI SMART MAX |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-6afc3dc9",
+      "type": "tv",
+      "name": "DIZI SMART PREMIUM |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-91df6e44",
+      "type": "tv",
+      "name": "DIZISMART MAX |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-3ff12b57",
+      "type": "tv",
+      "name": "DIZISMART PREMIUM |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-5e91854d",
+      "type": "tv",
+      "name": "DMAX |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-69c68749",
+      "type": "tv",
+      "name": "DMAX |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-4203e503",
+      "type": "tv",
+      "name": "DMAX HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-17a860f7",
+      "type": "tv",
+      "name": "DMAX HEVC |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-8c4473f4",
+      "type": "tv",
+      "name": "DOCUBOX HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-f38cd3dd",
+      "type": "tv",
+      "name": "DORU TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-00895c2d",
+      "type": "tv",
+      "name": "DOST TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-6ff2b86d",
+      "type": "tv",
+      "name": "DOST TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-25e612bd",
+      "type": "tv",
+      "name": "DOST TV |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-b7da279d",
+      "type": "tv",
+      "name": "DREAM AKSIYON |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-fed4c0f2",
+      "type": "tv",
+      "name": "DREAM ANIMASYON |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-023abbf1",
+      "type": "tv",
+      "name": "DREAM BEIN OFFICE 1 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-9f3e0bba",
+      "type": "tv",
+      "name": "DREAM BEIN OFFICE 10 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-6fc0fd56",
+      "type": "tv",
+      "name": "DREAM BEIN OFFICE 2 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-58124e8f",
+      "type": "tv",
+      "name": "DREAM BEIN OFFICE 3 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-a659d167",
+      "type": "tv",
+      "name": "DREAM BEIN OFFICE 4 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-0806cfcd",
+      "type": "tv",
+      "name": "DREAM BEIN OFFICE 5 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-524dc503",
+      "type": "tv",
+      "name": "DREAM BEIN OFFICE 6 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-cf09631b",
+      "type": "tv",
+      "name": "DREAM BEIN OFFICE 7 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-7aea34d7",
+      "type": "tv",
+      "name": "DREAM BEIN OFFICE 8 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-9aecccf7",
+      "type": "tv",
+      "name": "DREAM BEIN OFFICE 9 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-44251d61",
+      "type": "tv",
+      "name": "DREAM BOX-SET |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-6e508dd2",
+      "type": "tv",
+      "name": "DREAM DRAM |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-bb070594",
+      "type": "tv",
+      "name": "DREAM KEMAL SUNAL |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-da58ddbf",
+      "type": "tv",
+      "name": "DREAM KOMEDI |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-9d2fc846",
+      "type": "tv",
+      "name": "DREAM KORKU |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-75ea54be",
+      "type": "tv",
+      "name": "DREAM LOCA 1 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-1a76b69f",
+      "type": "tv",
+      "name": "DREAM LOCA 2 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-62bcb307",
+      "type": "tv",
+      "name": "DREAM LOCA 3 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-cdd86a85",
+      "type": "tv",
+      "name": "DREAM NETFLIX |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-ef093f08",
+      "type": "tv",
+      "name": "DREAM SAVAS |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-8b897937",
+      "type": "tv",
+      "name": "DREAM TURK (BACKUP) |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-5ea40d0a",
+      "type": "tv",
+      "name": "DREAM TURK |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-8b58dbe0",
+      "type": "tv",
+      "name": "DREAM TURK |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-763580c0",
+      "type": "tv",
+      "name": "DREAM TURK |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-cf89b2c0",
+      "type": "tv",
+      "name": "DREAM TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-053d2954",
+      "type": "tv",
+      "name": "DREAM WESTERN |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-e34e8bf1",
+      "type": "tv",
+      "name": "DRT DENIZLI |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-fde7556e",
+      "type": "tv",
+      "name": "DUCU BOX |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-11e60fd7",
+      "type": "tv",
+      "name": "EBA TV ILKOKUL |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-be7cc008",
+      "type": "tv",
+      "name": "EBA TV LISE |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-455fd5a0",
+      "type": "tv",
+      "name": "EBA TV ORTAOKUL |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-bdeb0f62",
+      "type": "tv",
+      "name": "EDESSA TV |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-ae7ba796",
+      "type": "tv",
+      "name": "EDIRNE ETV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-1dd5a4ce",
+      "type": "tv",
+      "name": "EFKAR FM CANLI RADYO |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-48a55aa0",
+      "type": "tv",
+      "name": "EGE ILE GAGA |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-7d47f51b",
+      "type": "tv",
+      "name": "EGE ILE GAGA |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-bd4b13f6",
+      "type": "tv",
+      "name": "EGE TURK TV |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-0010454e",
+      "type": "tv",
+      "name": "EKIN TURK |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-f1a89a4d",
+      "type": "tv",
+      "name": "EKO TURK |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-d511c21a",
+      "type": "tv",
+      "name": "EKOTURK |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-5399a2f5",
+      "type": "tv",
+      "name": "EKOTURK HD |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-0e166d5b",
+      "type": "tv",
+      "name": "ELAZIG KANAL 23 |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-b8993043",
+      "type": "tv",
+      "name": "ELAZIG KANAL FIRAT |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-e42f2b9b",
+      "type": "tv",
+      "name": "ELIF VE ARKADASLARI |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-acf69b01",
+      "type": "tv",
+      "name": "ELIFIN DUSLERI |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-30260ef0",
+      "type": "tv",
+      "name": "ELIFIN RUYASI |D",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-73f91624",
+      "type": "tv",
+      "name": "ENO AKSIYON 1 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-c9a3c199",
+      "type": "tv",
+      "name": "ENO AKSIYON 2 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-ab8aef00",
+      "type": "tv",
+      "name": "ENO ANIMASYON |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-c856acc8",
+      "type": "tv",
+      "name": "ENO TURK 1 |E",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-2e975e30",
+      "type": "tv",
+      "name": "ENO VIZYON 1 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-766c0226",
+      "type": "tv",
+      "name": "ENO VIZYON 10 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-896e33d5",
+      "type": "tv",
+      "name": "ENO VIZYON 11 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-6ed3cc6d",
+      "type": "tv",
+      "name": "ENO VIZYON 12 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-6c4f3c17",
+      "type": "tv",
+      "name": "ENO VIZYON 14 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-5d67cefa",
+      "type": "tv",
+      "name": "ENO VIZYON 15 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    },
+    {
+      "id": "pvka38ec9-watcheddeathlessiptv-7d877abb",
+      "type": "tv",
+      "name": "ENO VIZYON 2 |H",
+      "posterShape": "square",
+      "genres": [
+        "Tüm Kanallar",
+        "Watched"
+      ],
+      "poster": "https://i.hizliresim.com/ska5t9e.jpg"
+    }
+  ]
+}

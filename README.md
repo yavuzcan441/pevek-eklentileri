@@ -10,5 +10,5 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/yavuzcan441/pe
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/yavuzcan441/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler
-- **Filmci Abi -** — https://infilmizle.com
+- **Watched DeaTHLesS Iptv** — https://file.garden
 

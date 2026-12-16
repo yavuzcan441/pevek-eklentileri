@@ -1,0 +1,37 @@
+{
+  "id": "pevek.live.yavuzcan441.pevek-eklentileri",
+  "version": "2026.12.16",
+  "name": "Pêvek Eklentilerim Canlı TV",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri — canlı kanallar (akış adresleri düzenli yenilenir) · Pêvek ile yapılmıştır",
+  "resources": [
+    "catalog",
+    "meta",
+    "stream"
+  ],
+  "types": [
+    "tv"
+  ],
+  "idPrefixes": [
+    "pvka38ec9-"
+  ],
+  "catalogs": [
+    {
+      "type": "tv",
+      "id": "pvka38ec9-watcheddeathlessiptv-0",
+      "name": "Watched DeaTHLesS Iptv · Tüm Kanallar"
+    },
+    {
+      "type": "tv",
+      "id": "pvka38ec9-watcheddeathlessiptv-1",
+      "name": "Watched DeaTHLesS Iptv · Watched"
+    },
+    {
+      "type": "tv",
+      "id": "pvka38ec9-watcheddeathlessiptv-2",
+      "name": "Watched DeaTHLesS Iptv · DeaTHLesS"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false
+  }
+}

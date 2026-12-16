@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "url": "http://telif-atma-deathless-siker-adami-free-yayin.mywire.org/redom/packet/1.m3u8?v=aHR0cHM6Ly93d3cub2hhLnRvL29oYS10di9wbGF5LzQzMjkxMzI4NjE1M2Q3M2Q2YTliMw==",
+      "name": "Pêvek · Watched DeaTHLesS Iptv",
+      "title": "DINAMIK KORKU |D\ntelif-atma-deathless-siker-adami-free-yayin.mywire.org",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "Referer": "https://file.garden/",
+            "User-Agent": "salam"
+          }
+        }
+      }
+    }
+  ]
+}

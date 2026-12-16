@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "url": "http://jenerik2.cdn.zerocdn.com/DeaTHLess-Jenerik.mp4",
+      "name": "Pêvek · Watched DeaTHLesS Iptv",
+      "title": "TR: TELEGRAM DEATHLESS IPTV\njenerik2.cdn.zerocdn.com",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "Referer": "https://file.garden/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      }
+    }
+  ]
+}

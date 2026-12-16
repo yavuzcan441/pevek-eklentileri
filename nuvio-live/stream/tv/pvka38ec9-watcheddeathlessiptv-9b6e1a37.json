@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "url": "http://telif-atma-deathless-siker-adami-free-yayin.mywire.org/redom/packet/1.m3u8?v=aHR0cHM6Ly93d3cub2hhLnRvL29oYS10di9wbGF5LzI0MzI1NTYyMjQ0N2M0Y2E5ZDE0ZDQ=",
+      "name": "Pêvek · Watched DeaTHLesS Iptv",
+      "title": "NR1 DAMAR HD |D\ntelif-atma-deathless-siker-adami-free-yayin.mywire.org",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "Referer": "https://file.garden/",
+            "User-Agent": "salam"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -5,18 +5,17 @@
   "author": "yavuzcan441",
   "scrapers": [
     {
-      "id": "filmciabi",
-      "name": "Filmci Abi -",
-      "description": "infilmizle.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "23.0.10",
+      "id": "watcheddeathlessiptv",
+      "name": "Watched DeaTHLesS Iptv",
+      "description": "file.garden — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
       "author": "yavuzcan441",
       "supportedTypes": [
-        "movie",
         "tv"
       ],
-      "filename": "providers/filmciabi.js",
+      "filename": "providers/watcheddeathlessiptv.js",
       "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=infilmizle.com&sz=128",
+      "logo": "https://www.google.com/s2/favicons?domain=file.garden&sz=128",
       "contentLanguage": [
         "tr"
       ],

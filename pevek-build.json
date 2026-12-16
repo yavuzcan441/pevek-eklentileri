@@ -1,11 +1,15 @@
 {
-  "builtAt": "2026-12-16T19:32:20.661Z",
+  "builtAt": "2026-12-16T19:39:05.326Z",
   "repo": "yavuzcan441/pevek-eklentileri",
   "sites": 1,
   "bundles": 0,
   "cloudstreamModules": [
-    "FilmciAbi"
+    "WatchedDeaTHLesSIptv"
   ],
   "nuvioProviders": 1,
-  "errors": []
+  "errors": [],
+  "nuvioLive": {
+    "written": false,
+    "reason": "cheerio yok"
+  }
 }
