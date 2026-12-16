@@ -1,5 +1,25 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=selcuksportshda991deb66e.xyz&sz=128",
+        "fileHash": "sha256-ace9f305803887137f2d0ee1132db7864ec62adc238ea43658d77962f839e3d5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/yavuzcan441/pevek-eklentileri",
+        "fileSize": 291361,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "yavuzcan441"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 23001,
+        "internalName": "SelcukSportsHD",
+        "description": "SelcukSportsHD (selcuksportshda991deb66e.xyz) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/yavuzcan441/pevek-eklentileri/builds/SelcukSportsHD.cs3",
+        "name": "SelcukSportsHD"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=file.garden&sz=128",
         "fileHash": "sha256-ad929c10ebe4cd68d6c19752e5142dfafcbe87c1e60242c9c7ed58fc58c4aba9",
         "apiVersion": 1,
