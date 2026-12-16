@@ -1,1 +1,23 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=infilmizle.com&sz=128",
+        "fileHash": "sha256-8f2757251d99130d67296aa1cde3f8a79c7155c790796af440300ccb7307309b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/yavuzcan441/pevek-eklentileri",
+        "fileSize": 291238,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "yavuzcan441"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23010,
+        "internalName": "FilmciAbi",
+        "description": "Filmci Abi - (infilmizle.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/yavuzcan441/pevek-eklentileri/builds/FilmciAbi.cs3",
+        "name": "FilmciAbi"
+    }
+]
