@@ -1,5 +1,25 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hera34.xyz&sz=128",
+        "fileHash": "sha256-86f692ff7656c6c4b7dfa83704cfd7af049e9b0adcad65f70363c2784af2681c",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/yavuzcan441/pevek-eklentileri",
+        "fileSize": 292380,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "yavuzcan441"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 23001,
+        "internalName": "BeinsporPaket",
+        "description": "1 siteli paket: Hera34 \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/yavuzcan441/pevek-eklentileri/builds/BeinsporPaket.cs3",
+        "name": "BeinsporPaket"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
         "fileHash": "sha256-62fc0dc0b9c51daf9346e69b889c1a49ac83e12f3597c3fc0604ef93a52bf7a7",
         "apiVersion": 1,
