@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Live", "Movie", "TvSeries", "Anime", "Documentary", "Music"],
   "iconUrl": "",
-  "version": 6,
+  "version": 7,
   "headers": {},
   "search": {
     "url": "http://hera34.xyz:8080/get.php?username=O5BsH27n&password=L0ASMAPm&type=m3u_plus",
@@ -208,7 +208,7 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": ["fonts.googleapis.com"],
     "ajax": [],
     "prefer": [],
     "only": false,
