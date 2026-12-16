@@ -14,3 +14,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/yavuzcan44
 - **Hera34** — http://hera34.xyz:8080
 - **Watched DeaTHLesS Iptv** — https://file.garden
 
+## Paketler
+- **beinspor**: hera34

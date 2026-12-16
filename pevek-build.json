@@ -1,12 +1,13 @@
 {
-  "builtAt": "2026-12-16T20:46:57.399Z",
+  "builtAt": "2026-12-16T20:49:55.171Z",
   "repo": "yavuzcan441/pevek-eklentileri",
   "sites": 3,
-  "bundles": 0,
+  "bundles": 1,
   "cloudstreamModules": [
     "FullHDFilmizlesene",
     "Hera34",
-    "WatchedDeaTHLesSIptv"
+    "WatchedDeaTHLesSIptv",
+    "BeinsporPaket"
   ],
   "nuvioProviders": 3,
   "errors": [],
