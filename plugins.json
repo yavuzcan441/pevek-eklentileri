@@ -23,6 +23,26 @@
         "name": "FullHDFilmizlesene"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hera34.xyz&sz=128",
+        "fileHash": "sha256-e5f7302d2cded66f260028b5eef8d94558a9592ebdaf88f0dbaa137e8cfdf72f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/yavuzcan441/pevek-eklentileri",
+        "fileSize": 292151,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "yavuzcan441"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 23001,
+        "internalName": "Hera34",
+        "description": "Hera34 (hera34.xyz) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/yavuzcan441/pevek-eklentileri/builds/Hera34.cs3",
+        "name": "Hera34"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=file.garden&sz=128",
         "fileHash": "sha256-ad929c10ebe4cd68d6c19752e5142dfafcbe87c1e60242c9c7ed58fc58c4aba9",
         "apiVersion": 1,
